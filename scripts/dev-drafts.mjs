@@ -1,16 +1,23 @@
-import { readFileSync, readdirSync } from 'node:fs'
+import { execFileSync } from 'node:child_process'
+import { readFileSync } from 'node:fs'
 import { setTimeout as sleep } from 'node:timers/promises'
 import { parse } from 'yaml'
 
 const site = 'https://adewaleabati.com'
-const pilot = ['2026/everybody-has-to-design', '2026/why-are-we-treating-personal-agents-like-social-networks']
-const tagMap = { softwaredevelopment: 'programming', agents: 'aiagents' }
-const tech = new Set('ai aiagents agents programming design webdev javascript typescript python devrel mcp opensource softwareengineering machinelearning llm'.split(' '))
+const tagMap = {
+  softwaredevelopment: 'programming', agents: 'aiagents', agenticai: 'aiagents',
+  webdevelopment: 'webdev', developerrelations: 'devrel'
+}
 
-export function prepare(slug, source) {
+function frontmatter(source) {
   const match = source.replaceAll('\r\n', '\n').match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/)
-  if (!match) return
-  const meta = parse(match[1])
+  if (match) return { meta: parse(match[1]), body: match[2].trim() }
+}
+
+export function prepare(slug, source, previous) {
+  const parsed = frontmatter(source)
+  if (!parsed || (previous && frontmatter(previous)?.meta?.published === true)) return
+  const { meta } = parsed
   const url = site + '/posts/' + slug
   if (meta.published !== true || meta.external_url || meta.devto === false ||
       (meta.canonical_url != null && ![true, url].includes(meta.canonical_url))) return
@@ -18,18 +25,18 @@ export function prepare(slug, source) {
     const key = String(tag).toLowerCase().replace(/[^a-z0-9]/g, '')
     return tagMap[key] || key
   }).filter(Boolean))].slice(0, 4)
-  if (!pilot.includes(slug) && (!(meta.date >= '2026-12-15') ||
-      (meta.devto !== true && !tags.some(tag => tech.has(tag))))) return
+  if (![undefined, true, 'draft'].includes(meta.devto)) throw Error('Invalid devto setting in ' + slug)
 
   const cover = meta.cover_image && new URL(meta.cover_image, url).href
-  let body = match[2].trim()
-  if (/^---(?:\s|$)/.test(body) || /^::[a-z]/mi.test(body)) throw Error('Review unsupported markup in ' + slug)
-  body = body.split(/(^```[^\n]*\n[\s\S]*?^```[^\n]*$)/gm).map((part, i) => i % 2 ? part :
-    part.replace(/(\]\()((?:\.{0,2}\/|images\/)[^\s)]+)/g, (_, prefix, path) => prefix + new URL(path, url).href)
-  ).join('')
+  let body = parsed.body.split(/(^```[^\n]*\n[\s\S]*?^```[^\n]*$)/gm).map((part, i) => {
+    if (i % 2) return part
+    if (/^\s*::[a-z]|(?:^|\s):[a-z][\w-]*[\[{]/mi.test(part))
+      throw Error('Review unsupported Nuxt component in ' + slug)
+    return part.replace(/(\]\()((?:\.{0,2}\/|images\/)[^\s)]+)/g, (_, prefix, path) => prefix + new URL(path, url).href)
+  }).join('')
   if (cover) body = body.replace(/^!\[[^\]]*\]\(([^)]+)\)\s*/, (whole, image) => image === cover ? '' : whole)
   if (!meta.title || !body || /^---(?:\s|$)/.test(body)) throw Error('Check content in ' + slug)
-  return { title: meta.title, tags, main_image: cover, canonical_url: url, published: false,
+  return { title: meta.title, tags, main_image: cover, canonical_url: url, published: meta.devto !== 'draft',
     body_markdown: body + '\n\n*Originally published on [adewaleabati.com](' + url + ').*' }
 }
 
@@ -37,7 +44,7 @@ async function dev(path, article) {
   const response = await fetch('https://dev.to/api/' + path, {
     redirect: 'error', signal: AbortSignal.timeout(30000),
     headers: { 'api-key': process.env.DEVTO_API_KEY, Accept: 'application/vnd.forem.api-v1+json', 'Content-Type': 'application/json' },
-    ...(article && { method: 'POST', body: JSON.stringify({ article: { ...article, published: false } }) })
+    ...(article && { method: 'POST', body: JSON.stringify({ article }) })
   })
   if (!response.ok) throw Error('DEV ' + path + ' returned ' + response.status)
   return response.json()
@@ -91,19 +98,34 @@ export async function sync(drafts, create, api = dev, list = inventory, verify =
     if (!create) continue
     if (exists(await list(), draft)) continue
     const saved = await api('articles', draft)
-    const result = (await list('unpublished')).find(a => a.id === saved.id)
-    if (!result || result.published === true || result.published_at || result.canonical_url !== draft.canonical_url)
+    const result = (await list(draft.published ? 'published' : 'unpublished')).find(a => a.id === saved.id)
+    if (!result || result.published !== draft.published || result.canonical_url !== draft.canonical_url)
       throw Error('Check DEV dashboard for article ' + saved.id)
     known.push(result)
-    console.log('Verified draft', 'https://dev.to/dashboard', result.id)
+    console.log('Verified', draft.published ? result.url : 'https://dev.to/dashboard', result.id)
   }
+}
+
+function candidates(before, post) {
+  if (post) {
+    if (!/^(?:\d{4}\/)?[a-z0-9-]+$/.test(post)) throw Error('Invalid slug')
+    return [prepare(post, readFileSync('content/posts/' + post + '.md', 'utf8'))].filter(Boolean)
+  }
+  if (!/^[a-f0-9]{40}$/.test(before)) throw Error('Provide BEFORE or POST_SLUG')
+  const git = (...args) => execFileSync('git', args, { encoding: 'utf8' })
+  const changes = git('diff', '--name-status', '--diff-filter=AM', before, 'HEAD', '--', 'content/posts')
+  return changes.trim().split('\n').flatMap(line => {
+    const [status, path] = line.split('\t')
+    const slug = path?.match(/^content\/posts\/((?:\d{4}\/)?[a-z0-9-]+)\.md$/)?.[1]
+    if (!slug) return []
+    const previous = status === 'M' ? git('show', before + ':' + path) : undefined
+    return prepare(slug, readFileSync(path, 'utf8'), previous) || []
+  })
 }
 
 if (import.meta.main) {
   const create = process.argv.includes('--create')
   if (create && !process.env.DEVTO_API_KEY) throw Error('Set DEVTO_API_KEY in Actions secrets')
-  const drafts = readdirSync('content/posts', { recursive: true })
-    .filter(path => /^\d{4}\/[a-z0-9-]+\.md$/.test(path))
-    .map(path => prepare(path.slice(0, -3), readFileSync('content/posts/' + path, 'utf8'))).filter(Boolean)
-  await sync(drafts, create)
+  const posts = candidates(process.env.BEFORE, process.env.POST_SLUG)
+  if (posts.length) await sync(posts, create)
 }
