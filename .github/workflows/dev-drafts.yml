@@ -1,0 +1,36 @@
+name: Cross-post live articles to DEV
+on:
+  push:
+    branches: [main]
+    paths: ['content/posts/**/*.md']
+  workflow_dispatch:
+    inputs:
+      post:
+        description: 'Retry one live post by slug including year if present (e.g. 2026/everybody-has-to-design)'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  syndicate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm test
+      - run: node scripts/dev-drafts.mjs --create
+        env:
+          BEFORE: ${{ github.event.before }}
+          POST_SLUG: ${{ inputs.post }}
+          DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
