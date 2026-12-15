@@ -9,11 +9,11 @@ cover_image: /images/personal-agents/scratchpad-cover.png
 
 ![Personal agents gathered around a shared context board](/images/personal-agents/scratchpad-cover.png)
 
-Every major AI / tech company today seem to feel the need to launch their own personal AI agent product. I can’t shake the feeling that they assume these will operate like social media - where you can have different friends, followings and messages sent out independently. Or maybe I’m wrong and it’s a race to see who wins - or even worse, just accumulate user data - Instinct and Muse are completely free by the way.
+Every major AI / tech company today seems to feel the need to launch their own personal AI agent product. I can’t shake the feeling that they assume these will operate like social media - where you can have different friends, followings and messages sent out independently. Or maybe I’m wrong and it’s a race to see who wins - or even worse, just accumulate user data - Instinct and Muse are completely free by the way.
 
 Personal agents however own a central piece of operation - your context. Muse, Instinct, Dots, Grok Bot etc all seem to promise the same things - let us know you, connect us to xyz, give us a goal or everyday task, and we’ll make sure you’re well taken care of.
 
-If you want to try many of this, you end up having them process the same emails, calendar, documents etc and in their proactiveness, they end up buzzing you about the same things.
+If you want to try many of these, you end up having them process the same emails, calendar, documents etc and in their proactiveness, they end up buzzing you about the same things.
 
 The only way out of this is to try to tailor one of these products to a specific feature or area of your life - so that they never overlap, but that could get overwhelming real quick and it’s easy for you to become the bottleneck. I’m curious to know how you’re managing this if you are actually using many of these tools together.
 
