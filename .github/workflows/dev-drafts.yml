@@ -1,0 +1,30 @@
+name: Prepare DEV drafts
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'content/posts/**/*.md'
+      - '.github/workflows/dev-drafts.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+concurrency: dev-drafts
+jobs:
+  drafts:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: node --test scripts/dev-drafts.test.mjs
+      - run: node scripts/dev-drafts.mjs --create
+        env:
+          DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
