@@ -1,7 +1,7 @@
 ---
 title: "Why are we treating personal agents like social networks?"
 date: 2026-12-15
-published: false
+published: true
 description: "My personal AI assistants keep buzzing me about the same things. I built a proof of concept in Notion so they can see who’s working on what and I can see what’s waiting on me."
 tags: ["AI", "Agents", "Productivity"]
 cover_image: /images/personal-agents/scratchpad-cover.png
