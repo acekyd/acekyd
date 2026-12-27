@@ -9,17 +9,17 @@
   "sectionOrder": ["hero", "audience", "metrics", "work", "formats", "process", "assets", "cta"],
   "seo": {
     "title": "Press & Media Kit - Adewale Abati",
-    "description": "Media kit for Adewale \"Ace\" Abati: 32K+ combined followers across X, Instagram, and YouTube. GitHub Star, speaker, and developer advocate. Rates shared privately on request.",
+    "description": "Media kit for Adewale \"Ace\" Abati: 39K+ combined followers across X, LinkedIn, Instagram, and YouTube. GitHub Star, speaker, and developer advocate. Rates shared privately on request.",
     "ogImage": "https://adewaleabati.com/og/press.png",
-    "ogStatLabel": "combined followers · X, Instagram, YouTube"
+    "ogStatLabel": "combined followers · X, LinkedIn, Instagram, YouTube"
   },
   "hero": {
     "eyebrow": "Press · Media kit",
     "name": "Adewale “Ace” Abati",
     "headline": "The developer who puts agents into real life.",
     "combinedStat": {
-      "value": "32K+",
-      "label": "combined followers across X, Instagram and YouTube"
+      "value": "39K+",
+      "label": "combined followers across X, LinkedIn, Instagram and YouTube"
     },
     "chips": [
       "GitHub Star",
@@ -40,13 +40,20 @@
     "clusters": [
       {
         "id": "developers",
-        "title": "Developers & builders",
+        "title": "Developers, builders & tech leaders",
         "stats": [
           {
             "platform": "X",
             "handle": "@acekyd",
             "href": "https://x.com/acekyd",
             "value": "22.4K",
+            "label": "followers"
+          },
+          {
+            "platform": "LinkedIn",
+            "handle": "in/acekyd",
+            "href": "https://www.linkedin.com/in/acekyd",
+            "value": "7K",
             "label": "followers"
           },
           {
@@ -94,6 +101,14 @@
         "detail": "775 median impressions per post (90d)"
       },
       {
+        "platform": "LinkedIn",
+        "handle": "in/acekyd",
+        "href": "https://www.linkedin.com/in/acekyd",
+        "value": "7K",
+        "label": "followers",
+        "detail": "Median 1,284 impressions per post (90d) · 2.6% median engagement"
+      },
+      {
         "platform": "Instagram",
         "handle": "@acekydtv",
         "href": "https://instagram.com/acekydtv",
@@ -111,13 +126,6 @@
       }
     ],
     "secondary": [
-      {
-        "platform": "LinkedIn",
-        "handle": "acekyd",
-        "href": "https://www.linkedin.com/in/acekyd/",
-        "value": "7K",
-        "label": "followers"
-      },
       {
         "platform": "TikTok",
         "handle": "@acekydtv",

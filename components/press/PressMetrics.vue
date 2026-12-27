@@ -8,7 +8,7 @@
       <p class="font-mono text-xs text-ink-faint">{{ press.metrics.updatedNote }}</p>
     </div>
 
-    <div class="grid gap-4 md:grid-cols-3">
+    <div class="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
       <a
         v-for="stat in press.metrics.platforms"
         :key="stat.platform"
@@ -26,7 +26,7 @@
       </a>
     </div>
 
-    <div v-if="press.metrics.secondary?.length" class="mt-4 grid gap-3 sm:grid-cols-2">
+    <div v-if="press.metrics.secondary?.length" class="mt-4 grid gap-3" :class="press.metrics.secondary.length > 1 ? 'sm:grid-cols-2' : ''">
       <a
         v-for="stat in press.metrics.secondary"
         :key="stat.platform"

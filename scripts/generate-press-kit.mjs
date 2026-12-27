@@ -86,7 +86,7 @@ function pdfHtml() {
   const platforms = PRESS.metrics.platforms
     .map((s) => `<div class="stat"><span>${esc(s.platform)} · ${esc(s.handle)}</span><b>${esc(s.value)}</b><span>${esc(s.label)}</span><div class="muted">${esc(s.detail)}</div></div>`)
     .join('')
-  const secondary = PRESS.metrics.secondary
+  const secondary = (PRESS.metrics.secondary || [])
     .map((s) => `${esc(s.platform)} ${esc(s.value)} ${esc(s.label)}`)
     .join(' · ')
   const formats = PRESS.formats.items
@@ -119,7 +119,7 @@ function pdfHtml() {
     .hero-stat { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
     .hero-stat b { font-size: 26px; letter-spacing: -0.03em; }
     h2 { margin: 0 0 7px; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: #8f6b00; }
-    .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; }
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; }
     .stat { border: 1px solid #e6e6e9; border-radius: 8px; padding: 7px; }
     .stat b { display: block; font-size: 17px; }
     .stat span { color: #71717a; }
@@ -149,7 +149,7 @@ function pdfHtml() {
   <div class="rule"></div>
   <h2>Platforms · ${esc(PRESS.metrics.updatedNote)}</h2>
   <div class="stats">${platforms}</div>
-  <p class="muted" style="margin:7px 0 0">Also: ${secondary}</p>
+  ${secondary ? `<p class="muted" style="margin:7px 0 0">Also: ${secondary}</p>` : ''}
   <div class="rule"></div>
   <h2>Selected work</h2>
   <ul>${work}</ul>

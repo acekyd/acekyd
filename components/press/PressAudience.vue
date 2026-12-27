@@ -10,7 +10,10 @@
         class="rounded-3xl border border-border bg-surface p-5 md:p-6"
       >
         <h3 class="text-lg font-semibold text-ink">{{ cluster.title }}</h3>
-        <div class="mt-4 grid gap-3 sm:grid-cols-2">
+        <div
+          class="mt-4 grid gap-3"
+          :class="cluster.stats.length >= 3 ? 'sm:grid-cols-3' : 'sm:grid-cols-2'"
+        >
           <a
             v-for="stat in cluster.stats"
             :key="`${cluster.id}-${stat.platform}-${stat.label}`"
