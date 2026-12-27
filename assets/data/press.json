@@ -10,7 +10,8 @@
   "seo": {
     "title": "Press & Media Kit - Adewale Abati",
     "description": "Media kit for Adewale \"Ace\" Abati: 32K+ combined followers across X, Instagram, and YouTube. GitHub Star, speaker, and developer advocate. Rates shared privately on request.",
-    "ogImage": "https://adewaleabati.com/og/press.png"
+    "ogImage": "https://adewaleabati.com/og/press.png",
+    "ogStatLabel": "combined followers · X, Instagram, YouTube"
   },
   "hero": {
     "eyebrow": "Press · Media kit",

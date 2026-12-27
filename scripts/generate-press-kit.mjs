@@ -59,10 +59,10 @@ async function writeOgCard() {
     <rect width="1200" height="8" fill="${ACCENT}"/>
     <text x="60" y="88" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="22" letter-spacing="3" fill="${ACCENT}">ADEWALEABATI.COM / PRESS</text>
     <text x="60" y="200" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="52" fill="${INK}">Media kit</text>
-    <text x="60" y="268" font-family="DejaVu Sans, Arial, sans-serif" font-size="28" fill="${INK}">Adewale “Ace” Abati</text>
-    <text x="60" y="330" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" fill="${MUTE}">The developer who puts agents into real life.</text>
-    <text x="60" y="430" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="64" fill="${ACCENT}">32K+</text>
-    <text x="60" y="472" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="${MUTE}">combined followers · X, Instagram, YouTube</text>
+    <text x="60" y="268" font-family="DejaVu Sans, Arial, sans-serif" font-size="28" fill="${INK}">${esc(PRESS.hero.name)}</text>
+    <text x="60" y="330" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" fill="${MUTE}">${esc(PRESS.hero.headline)}</text>
+    <text x="60" y="430" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="64" fill="${ACCENT}">${esc(PRESS.hero.combinedStat.value)}</text>
+    <text x="60" y="472" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="${MUTE}">${esc(PRESS.seo.ogStatLabel || PRESS.hero.combinedStat.label)}</text>
     <text x="60" y="560" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="${MUTE}">Updated ${esc(PRESS.updated)}</text>
   </svg>`
 
