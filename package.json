@@ -6,7 +6,8 @@
     "generate": "nuxt generate",
     "preview": "nuxt preview",
     "test": "vitest run",
-    "og:cards": "node scripts/generate-og-cards.mjs"
+    "og:cards": "node scripts/generate-og-cards.mjs",
+    "press:kit": "node scripts/generate-press-kit.mjs"
   },
   "devDependencies": {
     "@fortawesome/free-brands-svg-icons": "^6.6.0",

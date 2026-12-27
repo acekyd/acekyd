@@ -69,7 +69,7 @@ export default defineNuxtConfig({
   // Nitro configuration for static generation
   nitro: {
     prerender: {
-      routes: ['/rss.xml', '/sitemap.xml', '/llms.txt'],
+      routes: ['/rss.xml', '/sitemap.xml', '/llms.txt', '/press'],
       // Slide decks are complete static HTML packages copied from public/.
       // Do not ask the Nuxt app renderer to resolve them as application routes.
       ignore: ['/slides/'],
@@ -100,5 +100,10 @@ export default defineNuxtConfig({
   // Performance optimizations
   experimental: {
     payloadExtraction: false
-  }
+  },
+
+  routeRules: {
+    '/partners': { redirect: { to: '/press', statusCode: 301 } },
+    '/partners/': { redirect: { to: '/press', statusCode: 301 } },
+  },
 });

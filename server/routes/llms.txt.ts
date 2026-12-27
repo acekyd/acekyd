@@ -35,6 +35,7 @@ export default defineEventHandler(async (event) => {
   lines.push(`- [Blog](${siteUrl}/posts): Articles on AI, open source, careers, and the web.`)
   lines.push(`- [Talks](${siteUrl}/talks): Conference and community speaking engagements.`)
   lines.push(`- [Projects](${siteUrl}/projects): Open-source projects and experiments.`)
+  lines.push(`- [Press](${siteUrl}/press): Media kit, audience figures, and partnership contact.`)
   lines.push('')
   lines.push('## Recent writing')
   lines.push('')

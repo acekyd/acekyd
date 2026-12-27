@@ -1,0 +1,219 @@
+{
+  "_comment": "Public press / media kit content for /press. Update stats here; the page and PDF both read this file. contactEmail is a placeholder until Ace confirms it.",
+  "updated": "27 Dec 2026",
+  "updatedLong": "27 December 2026",
+  "path": "/press",
+  "pdfPath": "/ace-media-kit.pdf",
+  "pdfLabel": "Download media kit",
+  "contactEmail": "adewale@acehq.xyz",
+  "sectionOrder": ["hero", "audience", "metrics", "work", "formats", "process", "assets", "cta"],
+  "seo": {
+    "title": "Press & Media Kit - Adewale Abati",
+    "description": "Media kit for Adewale \"Ace\" Abati: 32K+ combined followers across X, Instagram, and YouTube. GitHub Star, speaker, and developer advocate. Rates shared privately on request.",
+    "ogImage": "https://adewaleabati.com/og/press.png"
+  },
+  "hero": {
+    "eyebrow": "Press · Media kit",
+    "name": "Adewale “Ace” Abati",
+    "headline": "The developer who puts agents into real life.",
+    "combinedStat": {
+      "value": "32K+",
+      "label": "combined followers across X, Instagram and YouTube"
+    },
+    "chips": [
+      "GitHub Star",
+      "Previously at Block · goose",
+      "~25 talks"
+    ],
+    "primaryCta": "Work with me",
+    "headshot": {
+      "webp": "/press/ace-headshot-portrait.webp",
+      "jpg": "/press/ace-headshot-portrait.jpg",
+      "download": "/press/ace-headshot.jpg",
+      "alt": "Studio portrait of Adewale “Ace” Abati"
+    }
+  },
+  "audience": {
+    "eyebrow": "Audience",
+    "title": "Two audiences.",
+    "clusters": [
+      {
+        "id": "developers",
+        "title": "Developers & builders",
+        "stats": [
+          {
+            "platform": "X",
+            "handle": "@acekyd",
+            "href": "https://x.com/acekyd",
+            "value": "22.4K",
+            "label": "followers"
+          },
+          {
+            "platform": "YouTube",
+            "handle": "@acekydtv",
+            "href": "https://www.youtube.com/@acekydtv",
+            "value": "1.1K",
+            "label": "subscribers"
+          }
+        ]
+      },
+      {
+        "id": "lifestyle",
+        "title": "Tech lifestyle",
+        "stats": [
+          {
+            "platform": "Instagram",
+            "handle": "@acekydtv",
+            "href": "https://instagram.com/acekydtv",
+            "value": "9.1K",
+            "label": "followers"
+          },
+          {
+            "platform": "Instagram",
+            "handle": "engagement",
+            "href": "https://instagram.com/acekydtv",
+            "value": "5.8%",
+            "label": "median engagement"
+          }
+        ]
+      }
+    ]
+  },
+  "metrics": {
+    "eyebrow": "Platforms",
+    "title": "Per-platform metrics.",
+    "updatedNote": "Updated 27 Dec 2026",
+    "platforms": [
+      {
+        "platform": "X",
+        "handle": "@acekyd",
+        "href": "https://x.com/acekyd",
+        "value": "22.4K",
+        "label": "followers",
+        "detail": "775 median impressions per post (90d)"
+      },
+      {
+        "platform": "Instagram",
+        "handle": "@acekydtv",
+        "href": "https://instagram.com/acekydtv",
+        "value": "9.1K",
+        "label": "followers",
+        "detail": "~1.7K median feed views · 5.8% engagement"
+      },
+      {
+        "platform": "YouTube",
+        "handle": "@acekydtv",
+        "href": "https://www.youtube.com/@acekydtv",
+        "value": "1.1K",
+        "label": "subscribers",
+        "detail": "210K lifetime views · 240 videos · long-form tutorials & talks"
+      }
+    ],
+    "secondary": [
+      {
+        "platform": "LinkedIn",
+        "handle": "acekyd",
+        "href": "https://www.linkedin.com/in/acekyd/",
+        "value": "7K",
+        "label": "followers"
+      },
+      {
+        "platform": "TikTok",
+        "handle": "@acekydtv",
+        "href": "https://tiktok.com/@acekydtv",
+        "value": "964",
+        "label": "followers"
+      }
+    ]
+  },
+  "work": {
+    "eyebrow": "Selected work",
+    "title": "Samples to start from.",
+    "items": [
+      {
+        "kicker": "Talk · 2026",
+        "title": "The Modern AI Stack: Agents, MCP and Skills",
+        "detail": "AGNTCon + MCPCon Europe · slides on this site",
+        "href": "/slides/modern-ai-stack/"
+      },
+      {
+        "kicker": "Talk · 2026",
+        "title": "Scaling AI-Assisted Development in Large Codebases",
+        "detail": "RenderATL 2026 · slides on this site",
+        "href": "/slides/scaling-ai-large-codebases/"
+      },
+      {
+        "kicker": "Open source",
+        "title": "Made in Nigeria",
+        "detail": "1,100+ GitHub stars · community-curated projects",
+        "href": "https://madeinnigeria.dev/"
+      },
+      {
+        "kicker": "YouTube",
+        "title": "Chapter Leads Summit Keynote",
+        "detail": "OSCA Chapter Leads Summit 2024",
+        "href": "https://www.youtube.com/watch?v=Z2u3bsMNv0Q"
+      }
+    ]
+  },
+  "formats": {
+    "eyebrow": "Collaboration",
+    "title": "Formats that fit the work.",
+    "items": [
+      {
+        "name": "Technical tutorials & deep dives",
+        "detail": "Hands-on walkthroughs, long-form videos, and written guides."
+      },
+      {
+        "name": "Short-form demos",
+        "detail": "Reels and X video that show the product in a real workflow."
+      },
+      {
+        "name": "Launch support",
+        "detail": "Posts and threads timed to a release or announcement."
+      },
+      {
+        "name": "Talks & workshops",
+        "detail": "Conference talks, live builds, and team workshops."
+      }
+    ],
+    "ratesNote": "Rates are shared privately on request.",
+    "ratesCta": "Request rates"
+  },
+  "process": {
+    "eyebrow": "How we work",
+    "title": "A short, reviewable process.",
+    "steps": [
+      { "n": "01", "title": "Brief", "detail": "Product, goal, and timeline." },
+      { "n": "02", "title": "Concept & draft review", "detail": "You see the angle and the draft before anything goes live." },
+      { "n": "03", "title": "Publish & report", "detail": "The work ships, then you get a short performance recap." }
+    ],
+    "principles": [
+      { "title": "Hands-on only", "detail": "Demos use the real product, in a real workflow." },
+      { "title": "Honest takes", "detail": "The review stays candid, including the rough edges." },
+      { "title": "Clear disclosure", "detail": "Every partnership is labelled as a partnership." }
+    ]
+  },
+  "assets": {
+    "eyebrow": "Press assets",
+    "title": "Bios and headshot.",
+    "shortBio": {
+      "label": "Short bio",
+      "text": "Adewale “Ace” Abati is a web engineer and developer advocate, GitHub Star, and Agentic AI Foundation Ambassador. He helps technical products earn developer trust through hands-on demos, talks, and open source. Previously at Block, working on goose."
+    },
+    "longBio": {
+      "label": "Long bio",
+      "text": "Adewale “Ace” Abati is a web engineer and developer advocate who helps frontier technical products become understandable, credible, usable, and adopted. A GitHub Star and Agentic AI Foundation Ambassador, he works across applied agentic AI, open source, and developer education, helping engineers and non-developers use AI in practical workflows through engineering, technical storytelling, talks, and community teaching. He was previously at Block, working on goose, and has also worked with CodeSandbox, Flutterwave, Ingressive, Hirefreehands, and HotelsNG. Ace has given about 25 talks since 2017, including RenderATL and AGNTCon + MCPCon Europe. He publishes tutorials and long-form videos, and shares hands-on product walkthroughs with developers who trust real demos."
+    },
+    "headshotLabel": "Download approved headshot",
+    "copyLabel": "Copy",
+    "copiedLabel": "Copied"
+  },
+  "cta": {
+    "title": "Tell me about the product.",
+    "lead": "Include the product, the goal, and the timeline. Rates are shared privately on request.",
+    "primaryCta": "Work with me",
+    "mailtoSubject": "Partnership enquiry",
+    "mailtoBody": "Product:\nGoal:\nTimeline:\n"
+  }
+}
