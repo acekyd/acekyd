@@ -1,7 +1,5 @@
 <template>
   <div>
-    <TalksSpeakerKit />
-
     <!-- ===================== HEADER ===================== -->
     <PageHero
       eyebrow="Speaking"
@@ -15,6 +13,19 @@
           </div>
       </dl>
     </PageHero>
+
+    <div class="container-wide pt-8">
+      <a
+        href="#press-kit"
+        class="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-border bg-surface px-5 py-4 no-underline transition-colors hover:border-accent/40"
+      >
+        <span>
+          <span class="eyebrow mb-1 block">Speaker kit</span>
+          <span class="text-sm text-ink-soft">Booking a talk, podcast or panel? Jump to the speaker press kit ↓</span>
+        </span>
+        <span class="btn-ghost !px-4 !py-2 text-xs">Press kit</span>
+      </a>
+    </div>
 
     <div class="container-wide py-14 md:py-20">
       <!-- ===================== WATCH (from YouTube playlist) ===================== -->
@@ -123,6 +134,8 @@
         or <a href="mailto:acekyd01@gmail.com" class="link-underline font-medium">send an email</a>.
       </p>
     </div>
+
+    <TalksSpeakerKit />
   </div>
 </template>
 

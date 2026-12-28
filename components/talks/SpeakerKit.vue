@@ -1,45 +1,5 @@
 <template>
-  <div>
-    <section class="relative isolate overflow-hidden border-b border-border">
-      <ClientOnly>
-        <HeroAurora class="absolute inset-0 -z-10" />
-      </ClientOnly>
-
-      <div class="container-wide grid items-center gap-10 py-14 md:grid-cols-[1.15fr_0.85fr] md:gap-12 md:py-20">
-        <div class="order-2 animate-fade-up md:order-1">
-          <p class="eyebrow mb-5 flex items-center gap-2.5">
-            <span class="inline-block h-1.5 w-1.5 rounded-full bg-accent" />
-            {{ speaker.hero.eyebrow }}
-          </p>
-          <p class="text-sm font-semibold tracking-tight text-ink-soft">{{ speaker.hero.name }}</p>
-          <h1 class="mt-3 text-balance text-[clamp(2.1rem,5.4vw,3.6rem)] font-bold leading-[1.02] tracking-[-0.02em] text-ink">
-            {{ speaker.hero.headline }}
-          </h1>
-          <p class="mt-5 max-w-xl text-lg leading-relaxed text-ink-soft">{{ speaker.hero.lead }}</p>
-          <div class="mt-8 flex flex-wrap items-center gap-3">
-            <a :href="bookHref" class="btn">{{ speaker.hero.primaryCta }}</a>
-            <a href="#press-kit" class="btn-ghost">Press kit</a>
-          </div>
-        </div>
-
-        <div class="order-1 w-full md:order-2 md:justify-self-end">
-          <figure class="relative mx-auto w-full max-w-[340px]">
-            <div class="pointer-events-none absolute -inset-[12%] -z-10 bg-[radial-gradient(circle_at_50%_42%,var(--accent-soft),transparent_60%)] blur-3xl" />
-            <picture>
-              <source :srcset="speaker.hero.headshot.webp" type="image/webp" />
-              <img
-                :src="speaker.hero.headshot.jpg"
-                :alt="speaker.hero.headshot.alt"
-                width="960"
-                height="1200"
-                class="aspect-[4/5] w-full rounded-[28px] border border-border object-cover shadow-[var(--shadow)]"
-              />
-            </picture>
-          </figure>
-        </div>
-      </div>
-    </section>
-
+  <div class="border-t border-border">
     <section class="container-wide py-14 md:py-20">
       <p class="eyebrow mb-2">{{ speaker.topics.eyebrow }}</p>
       <h2 class="text-3xl font-bold tracking-tight text-ink md:text-4xl">{{ speaker.topics.title }}</h2>
