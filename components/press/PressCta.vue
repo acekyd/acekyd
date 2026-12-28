@@ -11,6 +11,10 @@
         <a :href="mailtoHref" class="link-underline">{{ press.contactEmail }}</a>
       </p>
       <p class="mt-3 text-xs text-ink-faint">Audience figures as of {{ press.updatedLong }}.</p>
+      <p v-if="press.cta.crossLink" class="mt-6 text-sm text-ink-soft">
+        {{ press.cta.crossLink.text }}
+        <NuxtLink :to="press.cta.crossLink.href" class="link-underline font-medium">{{ press.cta.crossLink.label }} →</NuxtLink>
+      </p>
     </div>
   </section>
 </template>

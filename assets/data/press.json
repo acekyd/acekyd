@@ -1,20 +1,20 @@
 {
-  "_comment": "Public press / media kit content for /press. Update stats here; the page and PDF both read this file. contactEmail is a placeholder until Ace confirms it.",
+  "_comment": "Brand media kit content for /media-kit. Page, PDF, and OG card read this file. contactEmail is a placeholder until Ace confirms it. bestContent items are PLACEHOLDER/TODO for Ace to replace.",
   "updated": "27 Dec 2026",
   "updatedLong": "27 December 2026",
-  "path": "/press",
+  "path": "/media-kit",
   "pdfPath": "/ace-media-kit.pdf",
   "pdfLabel": "Download media kit",
   "contactEmail": "adewale@acehq.xyz",
-  "sectionOrder": ["hero", "audience", "metrics", "work", "formats", "process", "assets", "cta"],
+  "sectionOrder": ["hero", "audience", "metrics", "content", "formats", "process", "cta"],
   "seo": {
-    "title": "Press & Media Kit - Adewale Abati",
-    "description": "Media kit for Adewale \"Ace\" Abati: 39K+ combined followers across X, LinkedIn, Instagram, and YouTube. GitHub Star, speaker, and developer advocate. Rates shared privately on request.",
-    "ogImage": "https://adewaleabati.com/og/press.png",
+    "title": "Media Kit - Adewale Abati",
+    "description": "Brand media kit for Adewale \"Ace\" Abati: 39K+ combined followers across X, LinkedIn, Instagram, and YouTube. Rates shared privately on request.",
+    "ogImage": "https://adewaleabati.com/og/media-kit.png",
     "ogStatLabel": "combined followers · X, LinkedIn, Instagram, YouTube"
   },
   "hero": {
-    "eyebrow": "Press · Media kit",
+    "eyebrow": "Brand · Media kit",
     "name": "Adewale “Ace” Abati",
     "headline": "The developer who puts agents into real life.",
     "combinedStat": {
@@ -24,9 +24,9 @@
     "chips": [
       "GitHub Star",
       "Previously at Block · goose",
-      "~25 talks"
+      "AAIF Ambassador"
     ],
-    "primaryCta": "Work with me",
+    "primaryCta": "Request rates",
     "headshot": {
       "webp": "/press/ace-headshot-portrait.webp",
       "jpg": "/press/ace-headshot-portrait.jpg",
@@ -39,8 +39,8 @@
     "title": "Two audiences.",
     "clusters": [
       {
-        "id": "developers",
-        "title": "Developers, builders & tech leaders",
+        "id": "professional",
+        "title": "Professional",
         "stats": [
           {
             "platform": "X",
@@ -67,7 +67,7 @@
       },
       {
         "id": "lifestyle",
-        "title": "Tech lifestyle",
+        "title": "Personal tech lifestyle",
         "stats": [
           {
             "platform": "Instagram",
@@ -77,11 +77,11 @@
             "label": "followers"
           },
           {
-            "platform": "Instagram",
-            "handle": "engagement",
-            "href": "https://instagram.com/acekydtv",
-            "value": "5.8%",
-            "label": "median engagement"
+            "platform": "TikTok",
+            "handle": "@acekydtv",
+            "href": "https://tiktok.com/@acekydtv",
+            "value": "964",
+            "label": "followers"
           }
         ]
       }
@@ -135,33 +135,38 @@
       }
     ]
   },
-  "work": {
-    "eyebrow": "Selected work",
-    "title": "Samples to start from.",
+  "content": {
+    "eyebrow": "Best-performing content",
+    "title": "Recent standout posts.",
+    "note": "PLACEHOLDER — Ace to replace these cards with real posts, URLs, and metrics.",
     "items": [
       {
-        "kicker": "Talk · 2026",
-        "title": "The Modern AI Stack: Agents, MCP and Skills",
-        "detail": "AGNTCon + MCPCon Europe · slides on this site",
-        "href": "/slides/modern-ai-stack/"
+        "todo": true,
+        "platform": "TODO",
+        "title": "TODO: best-performing post title",
+        "url": "",
+        "metric": "TODO: views or engagement"
       },
       {
-        "kicker": "Talk · 2026",
-        "title": "Scaling AI-Assisted Development in Large Codebases",
-        "detail": "RenderATL 2026 · slides on this site",
-        "href": "/slides/scaling-ai-large-codebases/"
+        "todo": true,
+        "platform": "TODO",
+        "title": "TODO: best-performing post title",
+        "url": "",
+        "metric": "TODO: views or engagement"
       },
       {
-        "kicker": "Open source",
-        "title": "Made in Nigeria",
-        "detail": "1,100+ GitHub stars · community-curated projects",
-        "href": "https://madeinnigeria.dev/"
+        "todo": true,
+        "platform": "TODO",
+        "title": "TODO: best-performing post title",
+        "url": "",
+        "metric": "TODO: views or engagement"
       },
       {
-        "kicker": "YouTube",
-        "title": "Chapter Leads Summit Keynote",
-        "detail": "OSCA Chapter Leads Summit 2024",
-        "href": "https://www.youtube.com/watch?v=Z2u3bsMNv0Q"
+        "todo": true,
+        "platform": "TODO",
+        "title": "TODO: best-performing post title",
+        "url": "",
+        "metric": "TODO: views or engagement"
       }
     ]
   },
@@ -180,10 +185,6 @@
       {
         "name": "Launch support",
         "detail": "Posts and threads timed to a release or announcement."
-      },
-      {
-        "name": "Talks & workshops",
-        "detail": "Conference talks, live builds, and team workshops."
       }
     ],
     "ratesNote": "Rates are shared privately on request.",
@@ -203,26 +204,16 @@
       { "title": "Clear disclosure", "detail": "Every partnership is labelled as a partnership." }
     ]
   },
-  "assets": {
-    "eyebrow": "Press assets",
-    "title": "Bios and headshot.",
-    "shortBio": {
-      "label": "Short bio",
-      "text": "Adewale “Ace” Abati is a web engineer and developer advocate, GitHub Star, and Agentic AI Foundation Ambassador. He helps technical products earn developer trust through hands-on demos, talks, and open source. Previously at Block, working on goose."
-    },
-    "longBio": {
-      "label": "Long bio",
-      "text": "Adewale “Ace” Abati is a web engineer and developer advocate who helps frontier technical products become understandable, credible, usable, and adopted. A GitHub Star and Agentic AI Foundation Ambassador, he works across applied agentic AI, open source, and developer education, helping engineers and non-developers use AI in practical workflows through engineering, technical storytelling, talks, and community teaching. He was previously at Block, working on goose, and has also worked with CodeSandbox, Flutterwave, Ingressive, Hirefreehands, and HotelsNG. Ace has given about 25 talks since 2017, including RenderATL and AGNTCon + MCPCon Europe. He publishes tutorials and long-form videos, and shares hands-on product walkthroughs with developers who trust real demos."
-    },
-    "headshotLabel": "Download approved headshot",
-    "copyLabel": "Copy",
-    "copiedLabel": "Copied"
-  },
   "cta": {
-    "title": "Tell me about the product.",
+    "title": "Request rates.",
     "lead": "Include the product, the goal, and the timeline. Rates are shared privately on request.",
-    "primaryCta": "Work with me",
-    "mailtoSubject": "Partnership enquiry",
-    "mailtoBody": "Product:\nGoal:\nTimeline:\n"
+    "primaryCta": "Request rates",
+    "mailtoSubject": "Rate request",
+    "mailtoBody": "Product:\nGoal:\nTimeline:\n",
+    "crossLink": {
+      "text": "Booking a talk or podcast?",
+      "label": "See the speaker kit",
+      "href": "/talks#press-kit"
+    }
   }
 }

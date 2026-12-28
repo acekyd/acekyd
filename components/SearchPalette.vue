@@ -102,9 +102,9 @@ const strip = (s?: string) =>
 const staticEntries: Entry[] = [
   { kind: 'page', title: 'Home', description: 'Intro & highlights', to: '/' },
   { kind: 'page', title: 'Blog', description: 'Articles & essays', to: '/posts' },
-  { kind: 'page', title: 'Talks', description: 'Conference & community talks', to: '/talks' },
+  { kind: 'page', title: 'Talks', description: 'Speaker kit, conference & community talks', to: '/talks' },
   { kind: 'page', title: 'Projects', description: 'Open source & experiments', to: '/projects' },
-  { kind: 'page', title: 'Press', description: 'Media kit & partnerships', to: '/press' },
+  { kind: 'page', title: 'Media kit', description: 'Brand partnerships & audience figures', to: '/media-kit' },
   { kind: 'page', title: 'Publications', description: 'Writing elsewhere', to: '/publications' },
 ].map((e) => ({ ...e, key: 'page:' + e.to, titleLc: e.title.toLowerCase(), hay: (e.title + ' ' + e.description).toLowerCase() }))
 

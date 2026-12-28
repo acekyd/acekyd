@@ -1,5 +1,7 @@
 <template>
   <div>
+    <TalksSpeakerKit />
+
     <!-- ===================== HEADER ===================== -->
     <PageHero
       eyebrow="Speaking"

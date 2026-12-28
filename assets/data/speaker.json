@@ -1,0 +1,122 @@
+{
+  "_comment": "Speaker kit content for /talks. Topics and highlights are drawn from talks.json. Podcast entries and the A/V note are PLACEHOLDER/TODO for Ace. contactEmail comes from press.json.",
+  "hero": {
+    "eyebrow": "Speaking · Speaker kit",
+    "name": "Adewale “Ace” Abati",
+    "headline": "The developer who puts agents into real life.",
+    "lead": "Keynotes, sessions, and mentorship on agents, applied AI, and developer relations.",
+    "primaryCta": "Book a talk",
+    "headshot": {
+      "webp": "/press/ace-headshot-portrait.webp",
+      "jpg": "/press/ace-headshot-portrait.jpg",
+      "download": "/press/ace-headshot.jpg",
+      "alt": "Studio portrait of Adewale “Ace” Abati"
+    }
+  },
+  "topics": {
+    "eyebrow": "Signature topics",
+    "title": "What I speak about.",
+    "items": [
+      {
+        "title": "Agents in real life",
+        "talks": [
+          "The Modern AI Stack: Agents, MCP and Skills",
+          "Adopting AI Agents as a Tool for Everyone",
+          "Intro to Goose"
+        ]
+      },
+      {
+        "title": "Applied AI",
+        "talks": [
+          "Scaling AI-Assisted Development in Large Codebases",
+          "Plugging AI into everything: Model Context Protocol Simplified"
+        ]
+      },
+      {
+        "title": "Developer relations",
+        "talks": [
+          "Supercharging your career with Social currency",
+          "Practical Approach To Contributing To Open Source",
+          "Making your first Code Contribution"
+        ]
+      }
+    ]
+  },
+  "highlights": {
+    "eyebrow": "Keynotes & recent talks",
+    "title": "Highlights.",
+    "items": [
+      {
+        "kicker": "Keynote · 2024",
+        "title": "Chapter Leads Summit Keynote",
+        "detail": "OSCA Chapter Leads Summit 2024",
+        "href": "https://www.youtube.com/watch?v=Z2u3bsMNv0Q"
+      },
+      {
+        "kicker": "Talk · 2026",
+        "title": "The Modern AI Stack: Agents, MCP and Skills",
+        "detail": "AGNTCon + MCPCon Europe · slides on this site",
+        "href": "/slides/modern-ai-stack/"
+      },
+      {
+        "kicker": "Talk · 2026",
+        "title": "Scaling AI-Assisted Development in Large Codebases",
+        "detail": "RenderATL 2026 · slides on this site",
+        "href": "/slides/scaling-ai-large-codebases/"
+      }
+    ]
+  },
+  "podcasts": {
+    "eyebrow": "Podcasts & panels",
+    "title": "Conversations and stages.",
+    "note": "PLACEHOLDER — Ace to add real podcast and panel appearances.",
+    "items": [
+      {
+        "todo": true,
+        "kind": "Podcast",
+        "title": "TODO: podcast or show name",
+        "detail": "TODO: episode title and date",
+        "href": ""
+      },
+      {
+        "todo": true,
+        "kind": "Panel",
+        "title": "TODO: panel or event name",
+        "detail": "TODO: topic and date",
+        "href": ""
+      },
+      {
+        "todo": true,
+        "kind": "Podcast",
+        "title": "TODO: podcast or show name",
+        "detail": "TODO: episode title and date",
+        "href": ""
+      }
+    ]
+  },
+  "pressKit": {
+    "eyebrow": "Press kit",
+    "title": "Bios, headshot, and booking.",
+    "base": "Based in Amsterdam.",
+    "avNote": "TODO: Ace to confirm A/V and booking requirements.",
+    "shortBio": {
+      "label": "Short bio · 50 words",
+      "text": "Adewale “Ace” Abati is a web engineer and developer advocate, GitHub Star, and Agentic AI Foundation Ambassador, based in Amsterdam. He helps technical products earn developer trust through hands-on demos, talks, and open source work. He speaks on agents, applied AI, and developer relations. Previously at Block, working on goose."
+    },
+    "longBio": {
+      "label": "Long bio · 120 words",
+      "text": "Adewale “Ace” Abati is a web engineer and developer advocate who helps frontier technical products become understandable, credible, usable, and adopted. A GitHub Star and Agentic AI Foundation Ambassador, he works across applied agentic AI, open source, and developer education, helping engineers and non-developers use AI in practical workflows through engineering, technical storytelling, talks, and community teaching. He was previously at Block, working on goose, and has also worked with CodeSandbox, Flutterwave, Ingressive, Hirefreehands, and HotelsNG. Ace speaks on agents in real life, applied AI, and developer relations, including RenderATL and AGNTCon + MCPCon Europe. He publishes tutorials and long-form videos, and shares hands-on walkthroughs with developers who trust real demos. He is based in Amsterdam and open to speaking invitations."
+    },
+    "headshotLabel": "Download approved headshot",
+    "copyLabel": "Copy",
+    "copiedLabel": "Copied",
+    "primaryCta": "Book a talk",
+    "mailtoSubject": "Talk or podcast booking",
+    "mailtoBody": "Event or show:\nDate:\nFormat:\n",
+    "crossLink": {
+      "text": "Brand partnership?",
+      "label": "See the media kit",
+      "href": "/media-kit"
+    }
+  }
+}

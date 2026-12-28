@@ -1,11 +1,11 @@
-// Rebuild press-page assets from the studio portrait and assets/data/press.json.
+// Rebuild media-kit assets from the studio portrait and assets/data/press.json.
 // Usage (from repo root):
 //   node scripts/generate-press-kit.mjs
 //
 // Writes:
 //   public/press/ace-headshot.webp|.jpg              1200px-wide standing portrait
-//   public/press/ace-headshot-portrait.webp|.jpg     4:5 crop used on /press and the PDF
-//   public/og/press.png                             1200x630 Open Graph card
+//   public/press/ace-headshot-portrait.webp|.jpg     4:5 crop used on /media-kit, /talks, and the PDF
+//   public/og/media-kit.png                         1200x630 Open Graph card
 //   public/ace-media-kit.pdf                        one-page media kit
 //
 // PDF generation needs Google Chrome or Chromium on PATH (`google-chrome` or `chromium`).
@@ -22,7 +22,7 @@ const ROOT = process.cwd()
 const PRESS = JSON.parse(fs.readFileSync(path.join(ROOT, 'assets/data/press.json'), 'utf8'))
 const SRC = path.join(ROOT, 'public/slides/modern-ai-stack/assets/studio-portrait-brown-bg-standing.jpg')
 const OUT_DIR = path.join(ROOT, 'public/press')
-const OG_OUT = path.join(ROOT, 'public/og/press.png')
+const OG_OUT = path.join(ROOT, 'public/og/media-kit.png')
 const PDF_OUT = path.join(ROOT, 'public/ace-media-kit.pdf')
 const HTML_TMP = path.join(ROOT, '.cache/press-media-kit.html')
 
@@ -57,7 +57,7 @@ async function writeOgCard() {
   const svg = `<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
     <rect width="1200" height="630" fill="${BG}"/>
     <rect width="1200" height="8" fill="${ACCENT}"/>
-    <text x="60" y="88" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="22" letter-spacing="3" fill="${ACCENT}">ADEWALEABATI.COM / PRESS</text>
+    <text x="60" y="88" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="22" letter-spacing="3" fill="${ACCENT}">ADEWALEABATI.COM / MEDIA KIT</text>
     <text x="60" y="200" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="52" fill="${INK}">Media kit</text>
     <text x="60" y="268" font-family="DejaVu Sans, Arial, sans-serif" font-size="28" fill="${INK}">${esc(PRESS.hero.name)}</text>
     <text x="60" y="330" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" fill="${MUTE}">${esc(PRESS.hero.headline)}</text>
@@ -96,8 +96,8 @@ function pdfHtml() {
     .map((s) => `<li><strong>${esc(s.title)}.</strong> ${esc(s.detail)}</li>`)
     .join('')
   const principles = PRESS.process.principles.map((p) => esc(p.title)).join(' · ')
-  const work = PRESS.work.items
-    .map((w) => `<li><strong>${esc(w.title)}.</strong> ${esc(w.detail)}</li>`)
+  const content = PRESS.content.items
+    .map((w) => `<li><strong>${esc(w.title)}.</strong> ${esc(w.platform)} · ${esc(w.metric)}</li>`)
     .join('')
 
   return `<!doctype html>
@@ -144,15 +144,15 @@ function pdfHtml() {
   <div class="rule"></div>
   <div class="hero-stat">
     <div><b>${esc(PRESS.hero.combinedStat.value)}</b> <span class="muted">${esc(PRESS.hero.combinedStat.label)}</span></div>
-    <div class="muted">adewaleabati.com/press</div>
+    <div class="muted">adewaleabati.com/media-kit</div>
   </div>
   <div class="rule"></div>
   <h2>Platforms · ${esc(PRESS.metrics.updatedNote)}</h2>
   <div class="stats">${platforms}</div>
   ${secondary ? `<p class="muted" style="margin:7px 0 0">Also: ${secondary}</p>` : ''}
   <div class="rule"></div>
-  <h2>Selected work</h2>
-  <ul>${work}</ul>
+  <h2>Best-performing content · TODO</h2>
+  <ul>${content}</ul>
   <div class="rule"></div>
   <h2>Formats · rates on request</h2>
   <div class="packs">${formats}</div>
@@ -161,11 +161,9 @@ function pdfHtml() {
   <ul>${steps}</ul>
   <p class="muted" style="margin:6px 0 0">${principles}</p>
   <div class="rule"></div>
-  <p>${esc(PRESS.assets.shortBio.text)}</p>
-  <div class="rule"></div>
   <footer>
-    <div><strong>Work with me</strong> · ${esc(PRESS.contactEmail)} · product, goal, timeline</div>
-    <div>adewaleabati.com/press</div>
+    <div><strong>Request rates</strong> · ${esc(PRESS.contactEmail)} · product, goal, timeline</div>
+    <div>adewaleabati.com/media-kit</div>
   </footer>
 </body>
 </html>`
@@ -196,7 +194,11 @@ async function writePdf() {
     `--print-to-pdf=${PDF_OUT}`,
     pathToFileURL(HTML_TMP).href,
   ], { encoding: 'utf8', timeout: 30000 })
-  fs.rmSync(profile, { recursive: true, force: true })
+  try {
+    fs.rmSync(profile, { recursive: true, force: true })
+  } catch (_) {
+    // Chrome can leave profile files briefly after exit.
+  }
   if (result.status !== 0) {
     throw new Error(`Chrome PDF export failed:\n${result.stderr || result.stdout}`)
   }
@@ -211,7 +213,7 @@ for (const f of [
   'public/press/ace-headshot.jpg',
   'public/press/ace-headshot-portrait.webp',
   'public/press/ace-headshot-portrait.jpg',
-  'public/og/press.png',
+  'public/og/media-kit.png',
   'public/ace-media-kit.pdf',
 ]) {
   const st = fs.statSync(path.join(ROOT, f))
