@@ -1,0 +1,141 @@
+[
+  {
+    "id": "desk",
+    "title": "On my desk",
+    "items": [
+      {
+        "id": "macbook",
+        "name": "14-inch MacBook Pro",
+        "why": "My M1 Max has 64 GB of memory. It’s where I run local models and edit videos.",
+        "reel": "",
+        "alt": "My MacBook open on a white desk",
+        "focus": 22
+      },
+      {
+        "id": "pc",
+        "name": "My custom PC",
+        "why": "Ryzen 9 7900X, 32 GB of DDR5 and a GeForce RTX 4070. And yes, that’s an Iron Man helmet on top.",
+        "reel": "DA0acphg--4",
+        "alt": "My white PC tower with the helmet on top",
+        "focus": 45
+      },
+      {
+        "id": "nuphy",
+        "name": "NuPhy Air75 V3",
+        "why": "Even with all the coding I hand off to agents, I still want typing to feel good.",
+        "reel": "DhSnfalhL2P",
+        "alt": "Typing on my white mechanical keyboard",
+        "focus": 50
+      },
+      {
+        "id": "libernovo",
+        "name": "LiberNovo Omni",
+        "why": "I filmed the assembly, then sat in it for my regular workdays before sharing my thoughts.",
+        "reel": "DVMEnbdDcq8",
+        "alt": "My assembled desk chair in the studio",
+        "focus": 55
+      }
+    ],
+    "also": [
+      "Gigabyte G27Q monitor",
+      "Logitech MX Master 4 SE",
+      "Elgato Stream Deck Neo",
+      "Divoom display",
+      "iPad and Apple Pencil",
+      "Bambu Lab 3D printer"
+    ]
+  },
+  {
+    "id": "cameras",
+    "title": "Behind the camera",
+    "items": [
+      {
+        "id": "x5",
+        "name": "Insta360 X5",
+        "why": "I got this for the angles I’d struggle to film on my own. I can pick the framing afterwards.",
+        "reel": "DZcvbbNE4Q9",
+        "alt": "My hand holding the X5 up to the camera",
+        "focus": 32
+      },
+      {
+        "id": "flow",
+        "name": "Insta360 Flow 2 Pro",
+        "why": "A phone gimbal for filming solo. I picked up the Creator Kit.",
+        "reel": "DOTb6CzArdp",
+        "alt": "Setting up my phone on the gimbal",
+        "focus": 40
+      },
+      {
+        "id": "link",
+        "name": "Insta360 Link 2",
+        "why": "The tracking is handy at my desk. Getting the lighting right has taken more experimenting.",
+        "reel": "DHobSw4pYJ0",
+        "alt": "Adjusting my webcam on top of the monitor",
+        "focus": 48
+      }
+    ],
+    "also": [
+      "Canon EOS M50 Mark II",
+      "Elgato Key Light Air",
+      "iPhone 15"
+    ]
+  },
+  {
+    "id": "wearables",
+    "title": "Glasses and mixed reality",
+    "items": [
+      {
+        "id": "even",
+        "name": "Even G2",
+        "why": "A little display in my line of sight. I was curious about what smart glasses could do without a camera.",
+        "reel": "Dc5zXYUjtqQ",
+        "alt": "The green display seen through my glasses",
+        "focus": 65
+      },
+      {
+        "id": "rayban",
+        "name": "Ray-Ban Meta",
+        "why": "For the moments when I want to record what I’m looking at and keep both hands free.",
+        "reel": "C7OTgHfNYG7",
+        "alt": "Wearing my dark-framed smart glasses",
+        "focus": 28
+      },
+      {
+        "id": "quest",
+        "name": "Meta Quest 3",
+        "why": "I use it less than I used to. Seeing a virtual object in my own room still gets me.",
+        "reel": "C0bcLc-MSSK",
+        "alt": "My Quest headsets side by side",
+        "focus": 94
+      }
+    ],
+    "also": [
+      "Apple Watch"
+    ]
+  },
+  {
+    "id": "games",
+    "title": "When I’m playing",
+    "items": [
+      {
+        "id": "switch",
+        "name": "Nintendo Switch 2",
+        "why": "My first handheld. For years I figured my PlayStation was enough.",
+        "reel": "DW65SlzDBjb",
+        "alt": "Holding my Switch 2 during setup",
+        "focus": 65
+      },
+      {
+        "id": "dualsense",
+        "name": "DualSense Edge",
+        "why": "My friends talked me into a custom controller. I was worried I’d get too used to it.",
+        "reel": "DTvQwiIFI5c",
+        "alt": "The black DualSense Edge box at unboxing",
+        "focus": 52
+      }
+    ],
+    "also": [
+      "PlayStation 5 Slim Digital Edition"
+    ]
+  }
+]
