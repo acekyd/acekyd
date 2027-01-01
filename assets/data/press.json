@@ -6,7 +6,7 @@
   "pdfPath": "/ace-media-kit.pdf",
   "pdfLabel": "Download media kit",
   "contactEmail": "adewale@acehq.xyz",
-  "sectionOrder": ["hero", "audience", "metrics", "content", "formats", "process", "cta"],
+  "sectionOrder": ["hero", "audience", "metrics", "demographics", "content", "formats", "process", "cta"],
   "seo": {
     "title": "Media Kit - Adewale Abati",
     "description": "Brand media kit for Adewale \"Ace\" Abati: 39K+ combined followers across X, LinkedIn, Instagram, and YouTube. Rates shared privately on request.",
@@ -60,7 +60,7 @@
             "platform": "YouTube",
             "handle": "@acekydtv",
             "href": "https://www.youtube.com/@acekydtv",
-            "value": "1.1K",
+            "value": "1.11K",
             "label": "subscribers"
           }
         ]
@@ -73,14 +73,14 @@
             "platform": "Instagram",
             "handle": "@acekydtv",
             "href": "https://instagram.com/acekydtv",
-            "value": "9.1K",
+            "value": "9.2K",
             "label": "followers"
           },
           {
             "platform": "TikTok",
             "handle": "@acekydtv",
             "href": "https://tiktok.com/@acekydtv",
-            "value": "964",
+            "value": "967",
             "label": "followers"
           }
         ]
@@ -112,17 +112,18 @@
         "platform": "Instagram",
         "handle": "@acekydtv",
         "href": "https://instagram.com/acekydtv",
-        "value": "9.1K",
+        "value": "9.2K",
         "label": "followers",
-        "detail": "~1.7K median feed views · 5.8% engagement"
+        "detail": "+38% followers in 30 days · 6.1% engagement · 1.7K median Reel views",
+        "note": "Last 30 days, Dec 2026"
       },
       {
         "platform": "YouTube",
         "handle": "@acekydtv",
         "href": "https://www.youtube.com/@acekydtv",
-        "value": "1.1K",
+        "value": "1.11K",
         "label": "subscribers",
-        "detail": "210K lifetime views · 240 videos · long-form tutorials & talks"
+        "detail": "209.9K lifetime views · 240 videos · long-form tutorials & talks"
       }
     ],
     "secondary": [
@@ -130,8 +131,41 @@
         "platform": "TikTok",
         "handle": "@acekydtv",
         "href": "https://tiktok.com/@acekydtv",
-        "value": "964",
-        "label": "followers"
+        "value": "967",
+        "label": "followers · 11.6% engagement"
+      }
+    ]
+  },
+  "demographics": {
+    "eyebrow": "Audience",
+    "title": "~78% male, over half aged 25–34",
+    "source": "Source: Instagram & YouTube via Beacons, Dec 2026",
+    "platforms": [
+      {
+        "platform": "Instagram",
+        "gender": [
+          { "label": "Male", "value": 79 },
+          { "label": "Female", "value": 21 }
+        ],
+        "ages": [
+          { "label": "18–24", "value": 22 },
+          { "label": "25–34", "value": 56 },
+          { "label": "35–44", "value": 15 },
+          { "label": "45+", "value": 7 }
+        ]
+      },
+      {
+        "platform": "YouTube",
+        "gender": [
+          { "label": "Male", "value": 78 },
+          { "label": "Female", "value": 22 }
+        ],
+        "ages": [
+          { "label": "18–24", "value": 16 },
+          { "label": "25–34", "value": 51 },
+          { "label": "35–44", "value": 23 },
+          { "label": "45+", "value": 7 }
+        ]
       }
     ]
   },

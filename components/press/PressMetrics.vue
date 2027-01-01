@@ -23,6 +23,7 @@
         <p class="mt-3 text-3xl font-bold tracking-tight text-ink">{{ stat.value }}</p>
         <p class="mt-1 text-sm text-ink-soft">{{ stat.label }}</p>
         <p class="mt-3 text-xs leading-relaxed text-ink-faint">{{ stat.detail }}</p>
+        <p v-if="stat.note" class="mt-2 font-mono text-[11px] text-ink-faint">{{ stat.note }}</p>
       </a>
     </div>
 

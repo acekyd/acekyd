@@ -84,11 +84,18 @@ async function writeOgCard() {
 function pdfHtml() {
   const photoPath = pathToFileURL(path.join(OUT_DIR, 'ace-headshot-portrait.jpg')).href
   const platforms = PRESS.metrics.platforms
-    .map((s) => `<div class="stat"><span>${esc(s.platform)} · ${esc(s.handle)}</span><b>${esc(s.value)}</b><span>${esc(s.label)}</span><div class="muted">${esc(s.detail)}</div></div>`)
+    .map((s) => `<div class="stat"><span>${esc(s.platform)} · ${esc(s.handle)}</span><b>${esc(s.value)}</b><span>${esc(s.label)}</span><div class="muted">${esc(s.detail)}</div>${s.note ? `<div class="muted">${esc(s.note)}</div>` : ''}</div>`)
     .join('')
   const secondary = (PRESS.metrics.secondary || [])
     .map((s) => `${esc(s.platform)} ${esc(s.value)} ${esc(s.label)}`)
     .join(' · ')
+  const demographics = (PRESS.demographics?.platforms || [])
+    .map((p) => {
+      const gender = p.gender.map((g) => `${esc(g.label)} ${esc(g.value)}%`).join(' · ')
+      const ages = p.ages.map((a) => `${esc(a.label)} ${esc(a.value)}%`).join(' · ')
+      return `<div class="stat"><span>${esc(p.platform)}</span><div>${gender}</div><div class="muted">${ages}</div></div>`
+    })
+    .join('')
   const formats = PRESS.formats.items
     .map((p) => `<div class="pack"><strong>${esc(p.name)}</strong><span>${esc(p.detail)}</span></div>`)
     .join('')
@@ -150,6 +157,10 @@ function pdfHtml() {
   <h2>Platforms · ${esc(PRESS.metrics.updatedNote)}</h2>
   <div class="stats">${platforms}</div>
   ${secondary ? `<p class="muted" style="margin:7px 0 0">Also: ${secondary}</p>` : ''}
+  <div class="rule"></div>
+  <h2>Audience · ${esc(PRESS.demographics.title)}</h2>
+  <div class="stats" style="grid-template-columns: repeat(2, 1fr)">${demographics}</div>
+  <p class="muted" style="margin:7px 0 0">${esc(PRESS.demographics.source)}</p>
   <div class="rule"></div>
   <h2>Best-performing content · TODO</h2>
   <ul>${content}</ul>
