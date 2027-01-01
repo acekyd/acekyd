@@ -26,7 +26,7 @@ Use npm scripts from `package.json`:
 - `npm run preview` previews the built site.
 - `npm run og:cards` generates Open Graph cards.
 
-There is no dedicated test or lint script currently defined. For behavioral changes, at minimum run the most relevant build or generation command before finishing.
+There is no dedicated test or lint script currently defined. Protect Netlify build minutes. Batch related changes and show Ace the exact scope for confirmation before creating a PR, running a build or generation command, pushing a deploy-connected branch or triggering Netlify. Until then use source checks and static mockups only. A direct push to main requires explicit approval.
 
 ## Implementation Notes
 
@@ -59,7 +59,7 @@ There is no dedicated test or lint script currently defined. For behavioral chan
 
 ## Verification
 
-Choose the narrowest meaningful verification for the change:
+After Ace confirms the batch and build, choose the narrowest meaningful verification for the change:
 
 - UI/component changes: run `npm run build` when feasible.
 - Static/content routing changes: run `npm run generate` when feasible.
