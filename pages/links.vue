@@ -14,10 +14,6 @@
         <h1 class="mt-4 text-2xl font-semibold tracking-tight text-gray-900">
           Adewale “Ace” Abati
         </h1>
-        <p class="mt-1 text-sm text-gray-600">
-          Web Engineer • Developer Advocate • Open Source
-        </p>
-
         <!-- Default social links (from home page) -->
         <div class="mt-5 space-y-3">
           <div class="flex justify-center gap-3">
@@ -50,15 +46,41 @@
           </div>
         </div>
 
+        <p class="mx-auto mt-4 max-w-sm text-balance text-sm text-gray-600">
+          I build with AI agents and help developers and teams figure out where they’re useful.
+        </p>
+
         <div v-if="pending" class="mt-8 text-sm text-gray-500">
           Loading links…
         </div>
 
         <div v-else-if="error" class="mt-8 rounded-xl border border-red-200 bg-red-50 p-4 text-left text-sm text-red-700">
-          Could not load links.
-          <div class="mt-1 text-xs opacity-80">{{ errorMessage }}</div>
+          Other links are unavailable. You can still book a session below.
         </div>
       </div>
+
+      <section id="sessions" class="mt-8 scroll-mt-20" aria-labelledby="sessions-title">
+        <h2 id="sessions-title" class="text-lg font-semibold">1:1 sessions</h2>
+        <div class="mt-4 divide-y divide-gray-200 rounded-2xl border border-gray-200 bg-white">
+          <article v-for="session in sessions" :key="session.title" class="p-4 sm:p-5">
+            <h3 class="font-semibold">{{ session.title }}</h3>
+            <div v-for="option in session.options" :key="option.id"
+              class="mt-2 flex items-start gap-4 [&+div]:mt-4 [&+div]:border-t [&+div]:border-gray-200 [&+div]:pt-4">
+              <ul class="flex-1 list-disc space-y-1 pl-4 text-sm leading-relaxed marker:text-amber-800">
+                <li v-for="item in option.highlights" :key="item">{{ item }}</li>
+              </ul>
+              <div class="shrink-0 text-right">
+                <p class="font-semibold leading-5 text-amber-800">€{{ option.eur }}</p>
+                <p class="mt-1 text-xs">{{ option.minutes }} min</p>
+                <a :href="option.bookingUrl" target="_blank" rel="noopener noreferrer"
+                  :aria-label="'Book ' + session.title + ' for ' + option.minutes + ' minutes on Prolena'"
+                  class="mt-2 inline-flex min-h-11 items-center rounded-full bg-amber-400 px-4 text-sm font-semibold text-gray-950 no-underline hover:bg-amber-300" @click="bookSession(option.id)">Book</a>
+              </div>
+            </div>
+            <p v-if="session.options[0]?.id === 'early-15'" class="mt-2 text-xs text-gray-600">Four spots a month.</p>
+          </article>
+        </div>
+      </section>
 
       <!-- Links -->
       <div v-if="items.length" class="mt-8 space-y-6">
@@ -235,6 +257,8 @@
 </template>
 
 <script setup lang="ts">
+import { sessions, type SessionId } from '~/assets/data/sessions'
+
 definePageMeta({ layout: false })
 
 type LinkItem = {
@@ -260,9 +284,21 @@ type LinksResponse = {
 
 const config = useRuntimeConfig()
 const route = useRoute()
+const { gtag } = useGtag()
+const placements = ['ig-bio', 'linkedin', 'ig-dm', 'ig-story']
+
+function bookSession(id: SessionId) {
+  const via = route.query.via
+  gtag('event', 'booking_click', {
+    page_id: 'links',
+    provider: 'prolena',
+    product_id: id,
+    entry_placement: typeof via === 'string' && placements.includes(via) ? via : 'unknown'
+  })
+}
 
 const pageTitle = 'Links - AceKYD'
-const pageDescription = 'Quick links for Adewale “Ace” Abati'
+const pageDescription = 'Book a one-on-one session with Adewale “Ace” Abati on careers in tech, products or AI adoption.'
 const pageUrl = computed(() => `${config.public.siteUrl}${route.path}`)
 
 // Reuse existing site image (you can swap this for a dedicated /public og image later)
@@ -296,15 +332,15 @@ useSeoMeta({
   twitterTitle: pageTitle,
   twitterDescription: pageDescription,
   twitterImage: socialImage,
-  twitterCreator: '@ace_kyd',
-  twitterSite: '@ace_kyd',
+  twitterCreator: '@acekyd',
+  twitterSite: '@acekyd',
 
   themeColor: '#f4b609',
   colorScheme: 'light'
 })
 
 const { data, pending, error } = await useFetch<LinksResponse>('/api/links', {
-  server: true
+  timeout: 5000, retry: 0, server: true
 })
 
 const items = computed(() => data.value?.items || [])
@@ -330,11 +366,6 @@ const grouped = computed(() => {
   }))
 })
 
-const errorMessage = computed(() => {
-  const e: any = error.value
-  return e?.statusMessage || e?.message || String(e || '')
-})
-
 const socialRow1 = computed(() => socialLinks.slice(0, 4))
 const socialRow2 = computed(() => socialLinks.slice(4))
 
@@ -354,8 +385,8 @@ const socialLinks = [
   },
   {
     label: 'Twitter',
-    ariaLabel: 'Adewale on Twitter',
-    href: 'https://twitter.com/ace_kyd/',
+    ariaLabel: 'Adewale on X',
+    href: 'https://x.com/acekyd',
     icon: ['fab', 'twitter']
   },
   {
