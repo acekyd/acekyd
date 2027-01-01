@@ -1,22 +1,23 @@
 {
-  "_comment": "Brand media kit content for /media-kit. Page, PDF, and OG card read this file. contactEmail is a placeholder until Ace confirms it. bestContent items are PLACEHOLDER/TODO for Ace to replace.",
+  "_comment": "Brand media kit content for /media-kit. Page, PDF, and OG card read this file. contactEmail is a placeholder until Ace confirms it. topContent thumbnails live under public/media-kit/posts/.",
   "updated": "27 Dec 2026",
   "updatedLong": "27 December 2026",
   "path": "/media-kit",
   "pdfPath": "/ace-media-kit.pdf",
   "pdfLabel": "Download media kit",
   "contactEmail": "adewale@acehq.xyz",
-  "sectionOrder": ["hero", "audience", "metrics", "demographics", "content", "formats", "process", "cta"],
+  "sectionOrder": ["hero", "metrics", "whatIMake", "demographics", "content", "formats", "process", "cta"],
   "seo": {
     "title": "Media Kit - Adewale Abati",
-    "description": "Brand media kit for Adewale \"Ace\" Abati: 39K+ combined followers across X, LinkedIn, Instagram, and YouTube. Rates shared privately on request.",
+    "description": "Media kit for Adewale \"Ace\" Abati, web engineer, developer advocate, and applied AI engineer. 39K+ combined followers across X, LinkedIn, Instagram, and YouTube.",
     "ogImage": "https://adewaleabati.com/og/media-kit.png",
     "ogStatLabel": "combined followers · X, LinkedIn, Instagram, YouTube"
   },
   "hero": {
     "eyebrow": "Brand · Media kit",
     "name": "Adewale “Ace” Abati",
-    "headline": "The developer who puts agents into real life.",
+    "headline": "Web engineer. Developer advocate. Applied AI engineer.",
+    "subline": "I combine years of shipping for the web, leading developer communities and building with AI agents, so technical products land with the people who use them.",
     "combinedStat": {
       "value": "39K+",
       "label": "combined followers across X, LinkedIn, Instagram and YouTube"
@@ -26,66 +27,14 @@
       "Previously at Block · goose",
       "AAIF Ambassador"
     ],
-    "primaryCta": "Request rates",
+    "primaryCta": "Get in touch",
+    "primaryCtaHref": "#get-in-touch",
     "headshot": {
       "webp": "/press/ace-headshot-portrait.webp",
       "jpg": "/press/ace-headshot-portrait.jpg",
       "download": "/press/ace-headshot.jpg",
       "alt": "Studio portrait of Adewale “Ace” Abati"
     }
-  },
-  "audience": {
-    "eyebrow": "Audience",
-    "title": "Two audiences.",
-    "clusters": [
-      {
-        "id": "professional",
-        "title": "Professional",
-        "stats": [
-          {
-            "platform": "X",
-            "handle": "@acekyd",
-            "href": "https://x.com/acekyd",
-            "value": "22.4K",
-            "label": "followers"
-          },
-          {
-            "platform": "LinkedIn",
-            "handle": "in/acekyd",
-            "href": "https://www.linkedin.com/in/acekyd",
-            "value": "7K",
-            "label": "followers"
-          },
-          {
-            "platform": "YouTube",
-            "handle": "@acekydtv",
-            "href": "https://www.youtube.com/@acekydtv",
-            "value": "1.11K",
-            "label": "subscribers"
-          }
-        ]
-      },
-      {
-        "id": "lifestyle",
-        "title": "Personal tech lifestyle",
-        "stats": [
-          {
-            "platform": "Instagram",
-            "handle": "@acekydtv",
-            "href": "https://instagram.com/acekydtv",
-            "value": "9.2K",
-            "label": "followers"
-          },
-          {
-            "platform": "TikTok",
-            "handle": "@acekydtv",
-            "href": "https://tiktok.com/@acekydtv",
-            "value": "967",
-            "label": "followers"
-          }
-        ]
-      }
-    ]
   },
   "metrics": {
     "eyebrow": "Platforms",
@@ -136,6 +85,25 @@
       }
     ]
   },
+  "whatIMake": {
+    "eyebrow": "What I make",
+    "title": "Professional, technical, and lifestyle content.",
+    "lead": "I make professional, technical, and lifestyle content, so a brand can pick the work that fits.",
+    "items": [
+      {
+        "name": "Professional",
+        "detail": "Talks, writing, and community work for people who build and ship software."
+      },
+      {
+        "name": "Technical",
+        "detail": "Tutorials, demos, and walkthroughs that show a product in a real workflow."
+      },
+      {
+        "name": "Lifestyle",
+        "detail": "Personal tech content about the tools, setups, and workflows behind the work."
+      }
+    ]
+  },
   "demographics": {
     "eyebrow": "Audience",
     "title": "~78% male, over half aged 25–34",
@@ -172,38 +140,96 @@
   "content": {
     "eyebrow": "Best-performing content",
     "title": "Recent standout posts.",
-    "note": "PLACEHOLDER — Ace to replace these cards with real posts, URLs, and metrics.",
-    "items": [
-      {
-        "todo": true,
-        "platform": "TODO",
-        "title": "TODO: best-performing post title",
-        "url": "",
-        "metric": "TODO: views or engagement"
-      },
-      {
-        "todo": true,
-        "platform": "TODO",
-        "title": "TODO: best-performing post title",
-        "url": "",
-        "metric": "TODO: views or engagement"
-      },
-      {
-        "todo": true,
-        "platform": "TODO",
-        "title": "TODO: best-performing post title",
-        "url": "",
-        "metric": "TODO: views or engagement"
-      },
-      {
-        "todo": true,
-        "platform": "TODO",
-        "title": "TODO: best-performing post title",
-        "url": "",
-        "metric": "TODO: views or engagement"
-      }
-    ]
+    "source": "Metrics via Beacons & X, Jan 2027"
   },
+  "topContent": [
+    {
+      "platform": "X",
+      "url": "https://x.com/acekyd/status/2105401044490690852",
+      "title": "Dr. Lionel Messi. Department of Football Science...",
+      "thumbnail": "",
+      "metrics": [
+        { "label": "Impressions", "value": "357.8K" },
+        { "label": "Likes", "value": "24.7K" }
+      ],
+      "date": "2026-09-30"
+    },
+    {
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/reel/DeZk3CaDtJb/",
+      "title": "Nahhhh!!! Prepare to be sick of me",
+      "thumbnail": "/media-kit/posts/instagram-2026-10-12-prepare-to-be-sick-of-me.jpg",
+      "metrics": [
+        { "label": "Views", "value": "34.3K" },
+        { "label": "Engagement", "value": "12.2%" }
+      ],
+      "date": "2026-10-12"
+    },
+    {
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/reel/DZX2SQNoxDB/",
+      "title": "What are we doing tonight, Brain?",
+      "thumbnail": "/media-kit/posts/instagram-2026-06-09-what-are-we-doing-tonight-brain.jpg",
+      "metrics": [
+        { "label": "Views", "value": "15.4K" },
+        { "label": "Engagement", "value": "6.9%" }
+      ],
+      "date": "2026-06-09"
+    },
+    {
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/reel/DgFwtQmgioU/",
+      "title": "Winter is coming, so I hosted a Game of Thrones...",
+      "thumbnail": "/media-kit/posts/instagram-2026-11-23-game-of-thrones-watch-party.jpg",
+      "metrics": [
+        { "label": "Views", "value": "7.5K" },
+        { "label": "Engagement", "value": "17.0%" }
+      ],
+      "date": "2026-11-23"
+    },
+    {
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/reel/DdMzIV2R5vZ/",
+      "title": "The iPhone Duo only comes in two refined colors",
+      "thumbnail": "/media-kit/posts/instagram-2026-09-12-iphone-duo-two-colors.jpg",
+      "metrics": [
+        { "label": "Views", "value": "8.2K" },
+        { "label": "Engagement", "value": "2.3%" }
+      ],
+      "date": "2026-09-12"
+    },
+    {
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=L1Lur2AOnXY",
+      "title": "Unboxing the PS5 DualSense Edge Controller",
+      "thumbnail": "/media-kit/posts/youtube-2026-01-20-ps5-dualsense-edge-unboxing.jpg",
+      "metrics": [
+        { "label": "Views", "value": "7.1K" }
+      ],
+      "date": "2026-01-20"
+    },
+    {
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=3od97GnaT8A",
+      "title": "Libernovo Omni Unboxing + Assembly",
+      "thumbnail": "/media-kit/posts/youtube-2026-02-16-libernovo-omni-unboxing.jpg",
+      "metrics": [
+        { "label": "Views", "value": "3.6K" }
+      ],
+      "date": "2026-02-16"
+    },
+    {
+      "platform": "TikTok",
+      "url": "https://www.tiktok.com/@acekydtv/video/7665368577469353233",
+      "title": "To build your own automated command center...",
+      "thumbnail": "/media-kit/posts/tiktok-2026-07-22-automated-command-center.jpg",
+      "metrics": [
+        { "label": "Views", "value": "3.5K" },
+        { "label": "Engagement", "value": "8.2%" }
+      ],
+      "date": "2026-07-22"
+    }
+  ],
   "formats": {
     "eyebrow": "Collaboration",
     "title": "Formats that fit the work.",
@@ -220,9 +246,7 @@
         "name": "Launch support",
         "detail": "Posts and threads timed to a release or announcement."
       }
-    ],
-    "ratesNote": "Rates are shared privately on request.",
-    "ratesCta": "Request rates"
+    ]
   },
   "process": {
     "eyebrow": "How we work",
@@ -239,11 +263,27 @@
     ]
   },
   "cta": {
-    "title": "Request rates.",
-    "lead": "Include the product, the goal, and the timeline. Rates are shared privately on request.",
-    "primaryCta": "Request rates",
-    "mailtoSubject": "Rate request",
-    "mailtoBody": "Product:\nGoal:\nTimeline:\n",
+    "title": "Get in touch.",
+    "lead": "Find me on X, LinkedIn, or Instagram, or copy the email below.",
+    "copyLabel": "Copy",
+    "copiedLabel": "Copied",
+    "platforms": [
+      {
+        "label": "X",
+        "handle": "@acekyd",
+        "href": "https://x.com/acekyd"
+      },
+      {
+        "label": "LinkedIn",
+        "handle": "/in/acekyd",
+        "href": "https://www.linkedin.com/in/acekyd"
+      },
+      {
+        "label": "Instagram",
+        "handle": "@acekydtv",
+        "href": "https://instagram.com/acekydtv"
+      }
+    ],
     "crossLink": {
       "text": "Booking a talk or podcast?",
       "label": "See the speaker kit",

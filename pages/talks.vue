@@ -130,8 +130,9 @@
 
       <p class="mt-10 border-t border-border pt-8 text-sm text-ink-faint">
         Want me to speak at your event?
-        <a href="https://twitter.com/ace_kyd" target="_blank" rel="noopener" class="link-underline font-medium">Reach out on X</a>
-        or <a href="mailto:acekyd01@gmail.com" class="link-underline font-medium">send an email</a>.
+        <a href="#press-kit" class="link-underline font-medium">Jump to the speaker kit</a>
+        or
+        <a href="https://x.com/acekyd" target="_blank" rel="noopener" class="link-underline font-medium">reach out on X</a>.
       </p>
     </div>
 

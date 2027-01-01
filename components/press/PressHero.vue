@@ -17,6 +17,10 @@
           {{ press.hero.headline }}
         </h1>
 
+        <p v-if="press.hero.subline" class="mt-5 max-w-xl text-base leading-relaxed text-ink-soft md:text-lg">
+          {{ press.hero.subline }}
+        </p>
+
         <ul class="mt-6 flex flex-wrap gap-2">
           <li
             v-for="chip in press.hero.chips"
@@ -33,7 +37,7 @@
         </dl>
 
         <div class="mt-8 flex flex-wrap items-center gap-3">
-          <a :href="mailtoHref" class="btn">{{ press.hero.primaryCta }}</a>
+          <a :href="press.hero.primaryCtaHref" class="btn">{{ press.hero.primaryCta }}</a>
           <a :href="press.pdfPath" class="btn-ghost" download>{{ press.pdfLabel }}</a>
         </div>
       </div>
@@ -58,11 +62,5 @@
 </template>
 
 <script setup lang="ts">
-const props = defineProps<{ press: Record<string, any> }>()
-
-const mailtoHref = computed(() => {
-  const subject = encodeURIComponent(props.press.cta.mailtoSubject)
-  const body = encodeURIComponent(props.press.cta.mailtoBody)
-  return `mailto:${props.press.contactEmail}?subject=${subject}&body=${body}`
-})
+defineProps<{ press: Record<string, any> }>()
 </script>

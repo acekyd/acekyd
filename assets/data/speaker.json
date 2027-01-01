@@ -3,9 +3,9 @@
   "hero": {
     "eyebrow": "Speaking · Speaker kit",
     "name": "Adewale “Ace” Abati",
-    "headline": "The developer who puts agents into real life.",
-    "lead": "Keynotes, sessions, and mentorship on agents, applied AI, and developer relations.",
-    "primaryCta": "Book a talk",
+    "headline": "Web engineer. Developer advocate. Applied AI engineer.",
+    "lead": "Keynotes, sessions, and mentorship on web engineering, developer advocacy, and applied agentic AI.",
+    "primaryCta": "Get in touch",
     "headshot": {
       "webp": "/press/ace-headshot-portrait.webp",
       "jpg": "/press/ace-headshot-portrait.jpg",
@@ -101,18 +101,17 @@
     "avNote": "TODO: Ace to confirm A/V and booking requirements.",
     "shortBio": {
       "label": "Short bio · 50 words",
-      "text": "Adewale “Ace” Abati is a web engineer and developer advocate, GitHub Star, and Agentic AI Foundation Ambassador, based in Amsterdam. He helps technical products earn developer trust through hands-on demos, talks, and open source work. He speaks on agents, applied AI, and developer relations. Previously at Block, working on goose."
+      "text": "Adewale “Ace” Abati is a web engineer, developer advocate, and applied AI engineer. Based in Amsterdam, he shipped for the web at HotelsNG, Flutterwave, and CodeSandbox. A GitHub Star and Agentic AI Foundation Ambassador, previously at Block on goose, with 25 talks, he now builds with AI agents."
     },
     "longBio": {
       "label": "Long bio · 120 words",
-      "text": "Adewale “Ace” Abati is a web engineer and developer advocate who helps frontier technical products become understandable, credible, usable, and adopted. A GitHub Star and Agentic AI Foundation Ambassador, he works across applied agentic AI, open source, and developer education, helping engineers and non-developers use AI in practical workflows through engineering, technical storytelling, talks, and community teaching. He was previously at Block, working on goose, and has also worked with CodeSandbox, Flutterwave, Ingressive, Hirefreehands, and HotelsNG. Ace speaks on agents in real life, applied AI, and developer relations, including RenderATL and AGNTCon + MCPCon Europe. He publishes tutorials and long-form videos, and shares hands-on walkthroughs with developers who trust real demos. He is based in Amsterdam and open to speaking invitations."
+      "text": "Adewale “Ace” Abati is a web engineer, developer advocate, and applied AI engineer whose work combines shipping for the web, leading developer communities, and building with AI agents. He has built products at HotelsNG, Flutterwave, CodeSandbox, Ingressive, and Hirefreehands. A GitHub Star and Agentic AI Foundation Ambassador, previously at Block working on goose, with 25 talks including RenderATL and AGNTCon + MCPCon Europe. He now works in applied agentic AI so technical products land with the people who use them, helping engineers and non-developers use AI in practical workflows through engineering, technical storytelling, talks, and community teaching. He publishes tutorials and long-form videos, shares hands-on walkthroughs with developers who trust real demos, and is based in Amsterdam and open to speaking invitations."
     },
     "headshotLabel": "Download approved headshot",
     "copyLabel": "Copy",
     "copiedLabel": "Copied",
-    "primaryCta": "Book a talk",
-    "mailtoSubject": "Talk or podcast booking",
-    "mailtoBody": "Event or show:\nDate:\nFormat:\n",
+    "primaryCta": "Get in touch",
+    "primaryCtaHref": "#get-in-touch",
     "crossLink": {
       "text": "Brand partnership?",
       "label": "See the media kit",

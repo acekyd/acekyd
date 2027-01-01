@@ -50,6 +50,8 @@
     <section id="press-kit" class="container-wide scroll-mt-24 py-14 md:py-20">
       <p class="eyebrow mb-2">{{ speaker.pressKit.eyebrow }}</p>
       <h2 class="text-3xl font-bold tracking-tight text-ink md:text-4xl">{{ speaker.pressKit.title }}</h2>
+      <p class="mt-4 max-w-2xl text-base font-semibold text-ink">{{ speaker.hero.headline }}</p>
+      <p class="mt-2 max-w-2xl text-sm leading-relaxed text-ink-soft">{{ speaker.hero.lead }}</p>
       <p class="mt-3 text-sm text-ink-soft">{{ speaker.pressKit.base }}</p>
       <p class="mt-2 text-sm text-ink-faint">{{ speaker.pressKit.avNote }}</p>
 
@@ -69,11 +71,33 @@
         <a :href="speaker.hero.headshot.download" class="btn-ghost" download="adewale-abati-headshot.jpg">
           {{ speaker.pressKit.headshotLabel }}
         </a>
-        <a :href="bookHref" class="btn">{{ speaker.pressKit.primaryCta }}</a>
+        <a :href="speaker.pressKit.primaryCtaHref" class="btn">{{ speaker.pressKit.primaryCta }}</a>
       </div>
-      <p class="mt-4 font-mono text-sm text-ink">
-        <a :href="bookHref" class="link-underline">{{ contactEmail }}</a>
-      </p>
+
+      <div id="get-in-touch" class="mt-8 scroll-mt-24 rounded-3xl border border-accent/30 bg-accent-soft p-6 md:p-8">
+        <h3 class="text-xl font-semibold text-ink">{{ contact.title }}</h3>
+        <p class="mt-2 text-sm leading-relaxed text-ink-soft">{{ contact.lead }}</p>
+        <div class="mt-5 flex flex-wrap gap-3">
+          <a
+            v-for="platform in contact.platforms"
+            :key="platform.label"
+            :href="platform.href"
+            target="_blank"
+            rel="noopener"
+            class="btn-ghost"
+          >
+            {{ platform.label }} · {{ platform.handle }}
+          </a>
+        </div>
+        <div class="mt-5">
+          <CopyEmail
+            :email="contactEmail"
+            :copy-label="contact.copyLabel"
+            :copied-label="contact.copiedLabel"
+          />
+        </div>
+      </div>
+
       <p class="mt-6 text-sm text-ink-soft">
         {{ speaker.pressKit.crossLink.text }}
         <NuxtLink :to="speaker.pressKit.crossLink.href" class="link-underline font-medium">{{ speaker.pressKit.crossLink.label }} →</NuxtLink>
@@ -87,16 +111,12 @@ import speakerData from 'assets/data/speaker.json'
 import pressData from 'assets/data/press.json'
 
 const speaker = speakerData as Record<string, any>
-const contactEmail = (pressData as Record<string, any>).contactEmail
+const press = pressData as Record<string, any>
+const contactEmail = press.contactEmail
+const contact = press.cta
 const bios = computed(() => [speaker.pressKit.shortBio, speaker.pressKit.longBio])
 const copied = ref('')
 let timer: ReturnType<typeof setTimeout> | undefined
-
-const bookHref = computed(() => {
-  const subject = encodeURIComponent(speaker.pressKit.mailtoSubject)
-  const body = encodeURIComponent(speaker.pressKit.mailtoBody)
-  return `mailto:${contactEmail}?subject=${subject}&body=${body}`
-})
 
 async function copy(text: string, label: string) {
   try {

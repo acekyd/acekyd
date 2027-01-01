@@ -60,7 +60,7 @@ async function writeOgCard() {
     <text x="60" y="88" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="22" letter-spacing="3" fill="${ACCENT}">ADEWALEABATI.COM / MEDIA KIT</text>
     <text x="60" y="200" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="52" fill="${INK}">Media kit</text>
     <text x="60" y="268" font-family="DejaVu Sans, Arial, sans-serif" font-size="28" fill="${INK}">${esc(PRESS.hero.name)}</text>
-    <text x="60" y="330" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" fill="${MUTE}">${esc(PRESS.hero.headline)}</text>
+    <text x="60" y="330" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="${MUTE}">${esc(PRESS.hero.headline)}</text>
     <text x="60" y="430" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="64" fill="${ACCENT}">${esc(PRESS.hero.combinedStat.value)}</text>
     <text x="60" y="472" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="${MUTE}">${esc(PRESS.seo.ogStatLabel || PRESS.hero.combinedStat.label)}</text>
     <text x="60" y="560" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="${MUTE}">Updated ${esc(PRESS.updated)}</text>
@@ -103,9 +103,6 @@ function pdfHtml() {
     .map((s) => `<li><strong>${esc(s.title)}.</strong> ${esc(s.detail)}</li>`)
     .join('')
   const principles = PRESS.process.principles.map((p) => esc(p.title)).join(' · ')
-  const content = PRESS.content.items
-    .map((w) => `<li><strong>${esc(w.title)}.</strong> ${esc(w.platform)} · ${esc(w.metric)}</li>`)
-    .join('')
 
   return `<!doctype html>
 <html lang="en">
@@ -145,7 +142,7 @@ function pdfHtml() {
     <div>
       <div class="kicker">Press · Media kit · Updated ${esc(PRESS.updated)}</div>
       <h1>Adewale “Ace” Abati</h1>
-      <p class="lead">${esc(PRESS.hero.headline)}<br />${esc(PRESS.hero.chips.join(' · '))}</p>
+      <p class="lead">${esc(PRESS.hero.headline)}<br />${esc(PRESS.hero.subline || '')}<br />${esc(PRESS.hero.chips.join(' · '))}</p>
     </div>
   </header>
   <div class="rule"></div>
@@ -158,14 +155,15 @@ function pdfHtml() {
   <div class="stats">${platforms}</div>
   ${secondary ? `<p class="muted" style="margin:7px 0 0">Also: ${secondary}</p>` : ''}
   <div class="rule"></div>
+  <h2>What I make</h2>
+  <p class="muted" style="margin:0 0 6px">${esc(PRESS.whatIMake.lead)}</p>
+  <div class="packs" style="grid-template-columns: 1fr 1fr 1fr">${(PRESS.whatIMake.items || []).map((p) => `<div class="pack"><strong>${esc(p.name)}</strong><span>${esc(p.detail)}</span></div>`).join('')}</div>
+  <div class="rule"></div>
   <h2>Audience · ${esc(PRESS.demographics.title)}</h2>
   <div class="stats" style="grid-template-columns: repeat(2, 1fr)">${demographics}</div>
   <p class="muted" style="margin:7px 0 0">${esc(PRESS.demographics.source)}</p>
   <div class="rule"></div>
-  <h2>Best-performing content · TODO</h2>
-  <ul>${content}</ul>
-  <div class="rule"></div>
-  <h2>Formats · rates on request</h2>
+  <h2>Formats</h2>
   <div class="packs">${formats}</div>
   <div class="rule"></div>
   <h2>How we work</h2>
@@ -173,7 +171,7 @@ function pdfHtml() {
   <p class="muted" style="margin:6px 0 0">${principles}</p>
   <div class="rule"></div>
   <footer>
-    <div><strong>Request rates</strong> · ${esc(PRESS.contactEmail)} · product, goal, timeline</div>
+    <div><strong>Get in touch</strong> · ${esc(PRESS.contactEmail)} · X @acekyd · LinkedIn /in/acekyd · Instagram @acekydtv</div>
     <div>adewaleabati.com/media-kit</div>
   </footer>
 </body>

@@ -9,20 +9,9 @@
         <p class="mt-2 text-sm leading-relaxed text-ink-faint">{{ item.detail }}</p>
       </article>
     </div>
-
-    <div class="mt-6 flex flex-wrap items-center gap-3">
-      <a :href="ratesHref" class="btn-ghost">{{ press.formats.ratesCta }}</a>
-      <p class="text-sm text-ink-faint">{{ press.formats.ratesNote }}</p>
-    </div>
   </section>
 </template>
 
 <script setup lang="ts">
-const props = defineProps<{ press: Record<string, any> }>()
-
-const ratesHref = computed(() => {
-  const subject = encodeURIComponent('Rate request')
-  const body = encodeURIComponent(props.press.cta.mailtoBody)
-  return `mailto:${props.press.contactEmail}?subject=${subject}&body=${body}`
-})
+defineProps<{ press: Record<string, any> }>()
 </script>

@@ -2,8 +2,8 @@
   <div>
     <template v-for="id in press.sectionOrder" :key="id">
       <PressHero v-if="id === 'hero'" :press="press" />
-      <PressAudience v-else-if="id === 'audience'" :press="press" />
       <PressMetrics v-else-if="id === 'metrics'" :press="press" />
+      <PressWhatIMake v-else-if="id === 'whatIMake'" :press="press" />
       <PressDemographics v-else-if="id === 'demographics'" :press="press" />
       <PressContent v-else-if="id === 'content'" :press="press" />
       <PressFormats v-else-if="id === 'formats'" :press="press" />
