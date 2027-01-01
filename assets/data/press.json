@@ -145,47 +145,24 @@
   "topContent": [
     {
       "platform": "X",
-      "url": "https://x.com/acekyd/status/2105401044490690852",
-      "title": "Dr. Lionel Messi. Department of Football Science...",
+      "url": "https://x.com/acekyd/status/2016482794839462175",
+      "title": "Here’s how I build with AI in 2026",
       "thumbnail": "",
       "metrics": [
-        { "label": "Impressions", "value": "357.8K" },
-        { "label": "Likes", "value": "24.7K" }
+        { "label": "Impressions", "value": "48.2K" },
+        { "label": "Likes", "value": "1.2K" }
       ],
-      "date": "2026-09-30"
+      "date": "2026-01-28"
     },
     {
-      "platform": "Instagram",
-      "url": "https://www.instagram.com/reel/DeZk3CaDtJb/",
-      "title": "Nahhhh!!! Prepare to be sick of me",
-      "thumbnail": "/media-kit/posts/instagram-2026-10-12-prepare-to-be-sick-of-me.jpg",
+      "platform": "X",
+      "url": "https://x.com/acekyd/status/2093353288024432807",
+      "title": "This is entirely AI?",
+      "thumbnail": "",
       "metrics": [
-        { "label": "Views", "value": "34.3K" },
-        { "label": "Engagement", "value": "12.2%" }
+        { "label": "Impressions", "value": "31.3K" }
       ],
-      "date": "2026-10-12"
-    },
-    {
-      "platform": "Instagram",
-      "url": "https://www.instagram.com/reel/DZX2SQNoxDB/",
-      "title": "What are we doing tonight, Brain?",
-      "thumbnail": "/media-kit/posts/instagram-2026-06-09-what-are-we-doing-tonight-brain.jpg",
-      "metrics": [
-        { "label": "Views", "value": "15.4K" },
-        { "label": "Engagement", "value": "6.9%" }
-      ],
-      "date": "2026-06-09"
-    },
-    {
-      "platform": "Instagram",
-      "url": "https://www.instagram.com/reel/DgFwtQmgioU/",
-      "title": "Winter is coming, so I hosted a Game of Thrones...",
-      "thumbnail": "/media-kit/posts/instagram-2026-11-23-game-of-thrones-watch-party.jpg",
-      "metrics": [
-        { "label": "Views", "value": "7.5K" },
-        { "label": "Engagement", "value": "17.0%" }
-      ],
-      "date": "2026-11-23"
+      "date": "2026-08-28"
     },
     {
       "platform": "Instagram",
@@ -193,10 +170,20 @@
       "title": "The iPhone Duo only comes in two refined colors",
       "thumbnail": "/media-kit/posts/instagram-2026-09-12-iphone-duo-two-colors.jpg",
       "metrics": [
-        { "label": "Views", "value": "8.2K" },
-        { "label": "Engagement", "value": "2.3%" }
+        { "label": "Views", "value": "8.2K" }
       ],
       "date": "2026-09-12"
+    },
+    {
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/reel/DYpdNelISDE/",
+      "title": "Are you still worthy? Or everything is gone?",
+      "thumbnail": "/media-kit/posts/instagram-2026-05-22-are-you-still-worthy.jpg",
+      "metrics": [
+        { "label": "Views", "value": "7.3K" },
+        { "label": "Engagement", "value": "5.6%" }
+      ],
+      "date": "2026-05-22"
     },
     {
       "platform": "YouTube",
@@ -209,14 +196,24 @@
       "date": "2026-01-20"
     },
     {
-      "platform": "YouTube",
-      "url": "https://www.youtube.com/watch?v=3od97GnaT8A",
-      "title": "Libernovo Omni Unboxing + Assembly",
-      "thumbnail": "/media-kit/posts/youtube-2026-02-16-libernovo-omni-unboxing.jpg",
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/reel/DU5nWfqDsGQ/",
+      "title": "The vibe coder is always right.",
+      "thumbnail": "/media-kit/posts/instagram-2026-02-18-vibe-coder-always-right.jpg",
       "metrics": [
-        { "label": "Views", "value": "3.6K" }
+        { "label": "Views", "value": "6.0K" }
       ],
-      "date": "2026-02-16"
+      "date": "2026-02-18"
+    },
+    {
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/reel/DVg2FwdiG5H/",
+      "title": "I definitely don’t use my Meta Quest as much...",
+      "thumbnail": "/media-kit/posts/instagram-2026-03-05-meta-quest.jpg",
+      "metrics": [
+        { "label": "Views", "value": "5.5K" }
+      ],
+      "date": "2026-03-05"
     },
     {
       "platform": "TikTok",
