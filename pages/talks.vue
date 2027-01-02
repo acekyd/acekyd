@@ -14,6 +14,19 @@
       </dl>
     </PageHero>
 
+    <div class="container-wide pt-8">
+      <a
+        href="#press-kit"
+        class="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-border bg-surface px-5 py-4 no-underline transition-colors hover:border-accent/40"
+      >
+        <span>
+          <span class="eyebrow mb-1 block">Speaker kit</span>
+          <span class="text-sm text-ink-soft">Booking a talk, podcast or panel? Jump to the speaker press kit ↓</span>
+        </span>
+        <span class="btn-ghost !px-4 !py-2 text-xs">Press kit</span>
+      </a>
+    </div>
+
     <div class="container-wide py-14 md:py-20">
       <!-- ===================== WATCH (from YouTube playlist) ===================== -->
       <section class="mb-16">
@@ -117,10 +130,13 @@
 
       <p class="mt-10 border-t border-border pt-8 text-sm text-ink-faint">
         Want me to speak at your event?
-        <a href="https://twitter.com/ace_kyd" target="_blank" rel="noopener" class="link-underline font-medium">Reach out on X</a>
-        or <a href="mailto:acekyd01@gmail.com" class="link-underline font-medium">send an email</a>.
+        <a href="#press-kit" class="link-underline font-medium">Jump to the speaker kit</a>
+        or
+        <a href="https://x.com/acekyd" target="_blank" rel="noopener" class="link-underline font-medium">reach out on X</a>.
       </p>
     </div>
+
+    <TalksSpeakerKit />
   </div>
 </template>
 

@@ -25,6 +25,7 @@ Use npm scripts from `package.json`:
 - `npm run generate` generates the static site.
 - `npm run preview` previews the built site.
 - `npm run og:cards` generates Open Graph cards.
+- `npm run press:kit` regenerates the press headshot, `/media-kit` OG card, and `public/ace-media-kit.pdf`.
 
 There is no dedicated test or lint script currently defined. Protect Netlify build minutes. Batch related changes and show Ace the exact scope for confirmation before creating a PR, running a build or generation command, pushing a deploy-connected branch or triggering Netlify. Until then use source checks and static mockups only. A direct push to main requires explicit approval.
 
@@ -65,5 +66,6 @@ After Ace confirms the batch and build, choose the narrowest meaningful verifica
 - Static/content routing changes: run `npm run generate` when feasible.
 - RSS/sitemap/`llms.txt` changes: inspect the route implementation and run a build or generation command.
 - OG card changes: run `npm run og:cards` only when the task involves generated cards.
+- Press kit changes: run `npm run press:kit` after editing `assets/data/press.json`, `assets/data/speaker.json`, or the studio portrait.
 
 If verification cannot be run, state the reason clearly in the final response.

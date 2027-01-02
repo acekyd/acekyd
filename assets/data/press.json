@@ -1,0 +1,263 @@
+{
+  "_comment": "Brand media kit content for /media-kit. Page, PDF, and OG card read this file. contactEmail is a placeholder until Ace confirms it. topContent entries are {platform, url, title, thumbnail, date}. Thumbnails live under public/media-kit/posts/.",
+  "updated": "27 Dec 2026",
+  "updatedLong": "27 December 2026",
+  "path": "/media-kit",
+  "pdfPath": "/ace-media-kit.pdf",
+  "pdfLabel": "Download media kit",
+  "contactEmail": "adewale@acehq.xyz",
+  "sectionOrder": ["hero", "metrics", "whatIMake", "demographics", "content", "formats", "process", "cta"],
+  "seo": {
+    "title": "Media Kit - Adewale Abati",
+    "description": "Media kit for Adewale \"Ace\" Abati, web engineer, developer advocate, and applied AI engineer. 39K+ combined followers across X, LinkedIn, Instagram, and YouTube.",
+    "ogImage": "https://adewaleabati.com/og/media-kit.png",
+    "ogStatLabel": "combined followers · X, LinkedIn, Instagram, YouTube"
+  },
+  "hero": {
+    "eyebrow": "Brand · Media kit",
+    "name": "Adewale “Ace” Abati",
+    "headline": "Web engineer. Developer advocate. Applied AI engineer.",
+    "subline": "I combine years of shipping for the web, leading developer communities and building with AI agents, so technical products land with the people who use them.",
+    "combinedStat": {
+      "value": "39K+",
+      "label": "combined followers across X, LinkedIn, Instagram and YouTube"
+    },
+    "chips": [
+      "GitHub Star",
+      "Previously at Block · goose",
+      "AAIF Ambassador"
+    ],
+    "primaryCta": "Get in touch",
+    "primaryCtaHref": "#get-in-touch",
+    "headshot": {
+      "webp": "/press/ace-headshot-portrait.webp",
+      "jpg": "/press/ace-headshot-portrait.jpg",
+      "download": "/press/ace-headshot.jpg",
+      "alt": "Studio portrait of Adewale “Ace” Abati"
+    }
+  },
+  "metrics": {
+    "eyebrow": "Platforms",
+    "title": "Per-platform metrics.",
+    "updatedNote": "Updated 27 Dec 2026",
+    "platforms": [
+      {
+        "platform": "X",
+        "handle": "@acekyd",
+        "href": "https://x.com/acekyd",
+        "value": "22.4K",
+        "label": "followers",
+        "detail": "775 median impressions per post (90d)"
+      },
+      {
+        "platform": "LinkedIn",
+        "handle": "in/acekyd",
+        "href": "https://www.linkedin.com/in/acekyd",
+        "value": "7K",
+        "label": "followers",
+        "detail": "Median 1,284 impressions per post (90d) · 2.6% median engagement"
+      },
+      {
+        "platform": "Instagram",
+        "handle": "@acekydtv",
+        "href": "https://instagram.com/acekydtv",
+        "value": "9.2K",
+        "label": "followers",
+        "detail": "+38% followers in 30 days · 6.1% engagement · 1.7K median Reel views",
+        "note": "Last 30 days, Dec 2026"
+      },
+      {
+        "platform": "YouTube",
+        "handle": "@acekydtv",
+        "href": "https://www.youtube.com/@acekydtv",
+        "value": "1.11K",
+        "label": "subscribers",
+        "detail": "209.9K lifetime views · 240 videos · long-form tutorials & talks"
+      }
+    ],
+    "secondary": [
+      {
+        "platform": "TikTok",
+        "handle": "@acekydtv",
+        "href": "https://tiktok.com/@acekydtv",
+        "value": "967",
+        "label": "followers · 11.6% engagement"
+      }
+    ]
+  },
+  "whatIMake": {
+    "eyebrow": "What I make",
+    "title": "Professional, technical, and lifestyle content.",
+    "lead": "I make professional, technical, and lifestyle content, so a brand can pick the work that fits.",
+    "items": [
+      {
+        "name": "Professional",
+        "detail": "Talks, writing, and community work for people who build and ship software."
+      },
+      {
+        "name": "Technical",
+        "detail": "Tutorials, demos, and walkthroughs that show a product in a real workflow."
+      },
+      {
+        "name": "Lifestyle",
+        "detail": "Personal tech content about the tools, setups, and workflows behind the work."
+      }
+    ]
+  },
+  "demographics": {
+    "eyebrow": "Audience",
+    "title": "~78% male, over half aged 25–34",
+    "source": "Source: Instagram & YouTube via Beacons, Dec 2026",
+    "platforms": [
+      {
+        "platform": "Instagram",
+        "gender": [
+          { "label": "Male", "value": 79 },
+          { "label": "Female", "value": 21 }
+        ],
+        "ages": [
+          { "label": "18–24", "value": 22 },
+          { "label": "25–34", "value": 56 },
+          { "label": "35–44", "value": 15 },
+          { "label": "45+", "value": 7 }
+        ]
+      },
+      {
+        "platform": "YouTube",
+        "gender": [
+          { "label": "Male", "value": 78 },
+          { "label": "Female", "value": 22 }
+        ],
+        "ages": [
+          { "label": "18–24", "value": 16 },
+          { "label": "25–34", "value": 51 },
+          { "label": "35–44", "value": 23 },
+          { "label": "45+", "value": 7 }
+        ]
+      }
+    ]
+  },
+  "content": {
+    "eyebrow": "Example work",
+    "title": "Example work.",
+    "lead": "A few recent pieces across platforms."
+  },
+  "topContent": [
+    {
+      "platform": "X",
+      "url": "https://x.com/acekyd/status/2016482794839462175",
+      "title": "Here’s how I build with AI in 2026",
+      "thumbnail": "/media-kit/posts/x-2026-01-28-how-i-build-with-ai.jpg",
+      "date": "2026-01-28"
+    },
+    {
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/reel/DdMzIV2R5vZ/",
+      "title": "The iPhone Duo only comes in two refined colors",
+      "thumbnail": "/media-kit/posts/instagram-2026-09-12-iphone-duo-two-colors.jpg",
+      "date": "2026-09-12"
+    },
+    {
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/reel/DYpdNelISDE/",
+      "title": "Are you still worthy? Or everything is gone?",
+      "thumbnail": "/media-kit/posts/instagram-2026-05-22-are-you-still-worthy.jpg",
+      "date": "2026-05-22"
+    },
+    {
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=L1Lur2AOnXY",
+      "title": "Unboxing the PS5 DualSense Edge Controller",
+      "thumbnail": "/media-kit/posts/youtube-2026-01-20-ps5-dualsense-edge-unboxing.jpg",
+      "date": "2026-01-20"
+    },
+    {
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=3od97GnaT8A",
+      "title": "Libernovo Omni Unboxing + Assembly",
+      "thumbnail": "/media-kit/posts/youtube-2026-02-16-libernovo-omni-unboxing.jpg",
+      "date": "2026-02-16"
+    },
+    {
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/reel/DU5nWfqDsGQ/",
+      "title": "The vibe coder is always right.",
+      "thumbnail": "/media-kit/posts/instagram-2026-02-18-vibe-coder-always-right.jpg",
+      "date": "2026-02-18"
+    },
+    {
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/reel/DVg2FwdiG5H/",
+      "title": "I definitely don’t use my Meta Quest as much...",
+      "thumbnail": "/media-kit/posts/instagram-2026-03-05-meta-quest.jpg",
+      "date": "2026-03-05"
+    },
+    {
+      "platform": "TikTok",
+      "url": "https://www.tiktok.com/@acekydtv/video/7665368577469353233",
+      "title": "To build your own automated command center...",
+      "thumbnail": "/media-kit/posts/tiktok-2026-07-22-automated-command-center.jpg",
+      "date": "2026-07-22"
+    }
+  ],
+  "formats": {
+    "eyebrow": "Collaboration",
+    "title": "Formats that fit the work.",
+    "items": [
+      {
+        "name": "Technical tutorials & deep dives",
+        "detail": "Hands-on walkthroughs, long-form videos, and written guides."
+      },
+      {
+        "name": "Short-form demos",
+        "detail": "Reels and X video that show the product in a real workflow."
+      },
+      {
+        "name": "Launch support",
+        "detail": "Posts and threads timed to a release or announcement."
+      }
+    ]
+  },
+  "process": {
+    "eyebrow": "How we work",
+    "title": "A short, reviewable process.",
+    "steps": [
+      { "n": "01", "title": "Brief", "detail": "Product, goal, and timeline." },
+      { "n": "02", "title": "Concept & draft review", "detail": "You see the angle and the draft before anything goes live." },
+      { "n": "03", "title": "Publish & report", "detail": "The work ships, then you get a short performance recap." }
+    ],
+    "principles": [
+      { "title": "Hands-on only", "detail": "Demos use the real product, in a real workflow." },
+      { "title": "Honest takes", "detail": "The review stays candid, including the rough edges." },
+      { "title": "Clear disclosure", "detail": "Every partnership is labelled as a partnership." }
+    ]
+  },
+  "cta": {
+    "title": "Get in touch.",
+    "lead": "Find me on X, LinkedIn, or Instagram, or copy the email below.",
+    "copyLabel": "Copy",
+    "copiedLabel": "Copied",
+    "platforms": [
+      {
+        "label": "X",
+        "handle": "@acekyd",
+        "href": "https://x.com/acekyd"
+      },
+      {
+        "label": "LinkedIn",
+        "handle": "/in/acekyd",
+        "href": "https://www.linkedin.com/in/acekyd"
+      },
+      {
+        "label": "Instagram",
+        "handle": "@acekydtv",
+        "href": "https://instagram.com/acekydtv"
+      }
+    ],
+    "crossLink": {
+      "text": "Booking a talk or podcast?",
+      "label": "See the speaker kit",
+      "href": "/talks#press-kit"
+    }
+  }
+}

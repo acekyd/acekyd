@@ -1,0 +1,121 @@
+{
+  "_comment": "Speaker kit content for /talks. Topics and highlights are drawn from talks.json. Podcast entries and the A/V note are PLACEHOLDER/TODO for Ace. contactEmail comes from press.json.",
+  "hero": {
+    "eyebrow": "Speaking · Speaker kit",
+    "name": "Adewale “Ace” Abati",
+    "headline": "Web engineer. Developer advocate. Applied AI engineer.",
+    "lead": "Keynotes, sessions, and mentorship on web engineering, developer advocacy, and applied agentic AI.",
+    "primaryCta": "Get in touch",
+    "headshot": {
+      "webp": "/press/ace-headshot-portrait.webp",
+      "jpg": "/press/ace-headshot-portrait.jpg",
+      "download": "/press/ace-headshot.jpg",
+      "alt": "Studio portrait of Adewale “Ace” Abati"
+    }
+  },
+  "topics": {
+    "eyebrow": "Signature topics",
+    "title": "What I speak about.",
+    "items": [
+      {
+        "title": "Agents in real life",
+        "talks": [
+          "The Modern AI Stack: Agents, MCP and Skills",
+          "Adopting AI Agents as a Tool for Everyone",
+          "Intro to Goose"
+        ]
+      },
+      {
+        "title": "Applied AI",
+        "talks": [
+          "Scaling AI-Assisted Development in Large Codebases",
+          "Plugging AI into everything: Model Context Protocol Simplified"
+        ]
+      },
+      {
+        "title": "Developer relations",
+        "talks": [
+          "Supercharging your career with Social currency",
+          "Practical Approach To Contributing To Open Source",
+          "Making your first Code Contribution"
+        ]
+      }
+    ]
+  },
+  "highlights": {
+    "eyebrow": "Keynotes & recent talks",
+    "title": "Highlights.",
+    "items": [
+      {
+        "kicker": "Keynote · 2024",
+        "title": "Chapter Leads Summit Keynote",
+        "detail": "OSCA Chapter Leads Summit 2024",
+        "href": "https://www.youtube.com/watch?v=Z2u3bsMNv0Q"
+      },
+      {
+        "kicker": "Talk · 2026",
+        "title": "The Modern AI Stack: Agents, MCP and Skills",
+        "detail": "AGNTCon + MCPCon Europe · slides on this site",
+        "href": "/slides/modern-ai-stack/"
+      },
+      {
+        "kicker": "Talk · 2026",
+        "title": "Scaling AI-Assisted Development in Large Codebases",
+        "detail": "RenderATL 2026 · slides on this site",
+        "href": "/slides/scaling-ai-large-codebases/"
+      }
+    ]
+  },
+  "podcasts": {
+    "eyebrow": "Podcasts & panels",
+    "title": "Conversations and stages.",
+    "note": "PLACEHOLDER — Ace to add real podcast and panel appearances.",
+    "items": [
+      {
+        "todo": true,
+        "kind": "Podcast",
+        "title": "TODO: podcast or show name",
+        "detail": "TODO: episode title and date",
+        "href": ""
+      },
+      {
+        "todo": true,
+        "kind": "Panel",
+        "title": "TODO: panel or event name",
+        "detail": "TODO: topic and date",
+        "href": ""
+      },
+      {
+        "todo": true,
+        "kind": "Podcast",
+        "title": "TODO: podcast or show name",
+        "detail": "TODO: episode title and date",
+        "href": ""
+      }
+    ]
+  },
+  "pressKit": {
+    "eyebrow": "Press kit",
+    "title": "Bios, headshot, and booking.",
+    "base": "Based in Amsterdam.",
+    "avNote": "TODO: Ace to confirm A/V and booking requirements.",
+    "shortBio": {
+      "label": "Short bio · 50 words",
+      "text": "Adewale “Ace” Abati is a web engineer, developer advocate, and applied AI engineer. Based in Amsterdam, he shipped for the web at HotelsNG, Flutterwave, and CodeSandbox. A GitHub Star and Agentic AI Foundation Ambassador, previously at Block on goose, with 25 talks, he now builds with AI agents."
+    },
+    "longBio": {
+      "label": "Long bio · 120 words",
+      "text": "Adewale “Ace” Abati is a web engineer, developer advocate, and applied AI engineer whose work combines shipping for the web, leading developer communities, and building with AI agents. He has built products at HotelsNG, Flutterwave, CodeSandbox, Ingressive, and Hirefreehands. A GitHub Star and Agentic AI Foundation Ambassador, previously at Block working on goose, with 25 talks including RenderATL and AGNTCon + MCPCon Europe. He now works in applied agentic AI so technical products land with the people who use them, helping engineers and non-developers use AI in practical workflows through engineering, technical storytelling, talks, and community teaching. He publishes tutorials and long-form videos, shares hands-on walkthroughs with developers who trust real demos, and is based in Amsterdam and open to speaking invitations."
+    },
+    "headshotLabel": "Download approved headshot",
+    "copyLabel": "Copy",
+    "copiedLabel": "Copied",
+    "primaryCta": "Get in touch",
+    "primaryCtaHref": "#get-in-touch",
+    "crossLink": {
+      "text": "Brand partnership?",
+      "label": "See the media kit",
+      "href": "/media-kit"
+    }
+  }
+}

@@ -11,6 +11,7 @@ export default defineAppConfig({
     { label: 'Blog', to: '/posts' },
     { label: 'Talks', to: '/talks' },
     { label: 'Projects', to: '/projects' },
+    { label: 'Media kit', to: '/media-kit' },
   ],
   socials: [
     { label: 'GitHub', href: 'https://github.com/acekyd/', icon: 'github' },
