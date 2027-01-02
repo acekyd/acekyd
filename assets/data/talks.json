@@ -16,7 +16,7 @@
     "title": "Practical Approach To Contributing To Open Source",
     "date": "",
     "event": "ForLoop Ibadan.",
-    "location": "Kwara, Nigeria",
+    "location": "Ibadan, Nigeria",
     "slides": "https://www.slideshare.net/AbatiAdewale/practical-approach-to-contributing-to-open-source-forloop-ibadan",
     "embedLink": "",
     "website": "",
@@ -55,7 +55,7 @@
     "location": "Lagos, Nigeria",
     "slides": "https://www.slideshare.net/AbatiAdewale/open-source-an-enabler-for-the-next-billion-users",
     "embedLink": "",
-    "website": "https://forloop.africa/events/building-for-your-next-billion-users-j7hj669u",
+    "website": "",
     "video": "",
     "abstract": ""
   },
@@ -79,7 +79,7 @@
     "location": "Lagos, Nigeria",
     "slides": "https://www.slideshare.net/AbatiAdewale/making-create-react-app-your-best-friend-react-summit-2018",
     "embedLink": "",
-    "website": "https://react-summit.com",
+    "website": "",
     "video": "",
     "abstract": ""
   },
@@ -101,7 +101,7 @@
     "date": "February 21, 2020",
     "event": "Open Source Festival",
     "location": "Lagos, Nigeria",
-    "slides": "https://www.slideshare.net/AbatiAdewale/making-create-react-app-your-best-friend-react-summit-2018",
+    "slides": "",
     "embedLink": "",
     "website": "https://sched.co/aSN3",
     "video": "",
@@ -116,7 +116,7 @@
     "slides": "https://speakerdeck.com/acekyd/building-for-the-world-from-nigeria-with-open-source",
     "embedLink": "",
     "website": "https://www.meetup.com/GitHub-Africa/events/276690809/",
-    "video": "",
+    "video": "https://www.youtube.com/watch?v=GUmPIhbvdHE",
     "abstract": "Using a listing of open source projects built by Nigerians for the world, we take a dive into the current state of open source in Nigeria. This talk is going to go over some data insights that we can get from this list and what we can do to improve them: demographics of contributors, languages, types of projects and also the people actively building stuff. It'd also shed some light on areas that we need to take note of including inclusion in open source."
   },
   {
@@ -127,7 +127,7 @@
     "location": "Online Event",
     "slides": "https://speakerdeck.com/acekyd/building-for-the-world-from-nigeria-with-open-source",
     "embedLink": "",
-    "website": "https://midwestphp.org/schedule#day2",
+    "website": "",
     "video": "",
     "abstract": "Using a listing of open source projects built by Nigerians for the world, we take a dive into the current state of open source in Nigeria. This talk is going to go over some data insights that we can get from this list and what we can do to improve them: demographics of contributors, languages, types of projects and also the people actively building stuff. It'd also shed some light on areas that we need to take note of including inclusion in open source."
   },
@@ -151,7 +151,7 @@
     "location": "Online Event",
     "slides": "https://www.slideshare.net/AbatiAdewale/jsworld-conference-online-improving-developer-collaboration-with-codesandbox",
     "embedLink": "",
-    "website": "https://jsworldconference.com/js-world-conference-2021-fall/online-program#d-1-s-9",
+    "website": "",
     "video": "",
     "abstract": "Let's find out how to rapidly create real and working prototypes, bring ideas to life and leverage CodeSandbox for knowledge sharing and collaboration between developers and communities - all with a single link."
   },
@@ -164,7 +164,7 @@
     "slides": "https://www.slideshare.net/AbatiAdewale/supercharging-your-career-with-social-currency-oscafest-2022pdf",
     "embedLink": "",
     "website": "https://festival.oscafrica.org/",
-    "video": "",
+    "video": "https://www.youtube.com/watch?v=BC_P6oAZ1qg",
     "abstract": "A lot of people have been led to believe that social currency is about making noise on social media and less about doing good work. This talk would go over the spectrum of social currency as it spans across both our public and private lives. And how we can make the most of it through the work we do."
   },
   {
@@ -175,7 +175,7 @@
     "location": "Online Event",
     "slides": "https://www.slideshare.net/AbatiAdewale/reimagining-web-development-in-your-browserpdf",
     "embedLink": "",
-    "website": "https://community.turing.com/events/details/turing-emea-community-presents-reimagining-web-development-in-your-browser/",
+    "website": "",
     "video": "",
     "abstract": "Web development is a fast-changing ecosystem with new technologies and libraries created on the go. To stay on top of everything, we have to make it as easy as possible to experiment and use these technologies with little to no setup. In this talk, we would be exploring the world of browser-based IDEs and how they are changing the ecosystem - improving collaboration, streamlined experiences and preconfigured development environments."
   },
@@ -197,9 +197,9 @@
     "date": "October 22, 2022",
     "event": "CityJS Lagos 2022",
     "location": "Lagos, Nigeria",
-    "slides": "https://www.slideshare.net/web-performance-as-rocket-science",
+    "slides": "https://www.slideshare.net/slideshow/web-performance-as-rocket-science/253766137",
     "embedLink": "",
-    "website": "https://nigeria.cityjsconf.org/",
+    "website": "",
     "video": "",
     "abstract": "Building applications for the web have evolved over the years, with new technologies and frameworks promising different things, browsers have also gotten smarter. Across board, we still prioritize creating a fast, seamless and accessible experience for users. This talk will be focused on simplifying some of the steps we can start practicing to optimize for performance in web applications."
   },
@@ -288,7 +288,7 @@
     "location": "Amsterdam, Netherlands",
     "slides": "/slides/modern-ai-stack/",
     "embedLink": "",
-    "website": "https://events.linuxfoundation.org/agntcon-mcpcon-europe/",
+    "website": "https://agntconmcpconeu26.sched.com/event/2RB8G/the-modern-ai-stack-agents-mcp-and-skills-adewale-abati-independent",
     "video": "",
     "abstract": "",
     "upcoming": true

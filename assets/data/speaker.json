@@ -1,11 +1,8 @@
 {
-  "_comment": "Speaker kit content for /talks. Topics and highlights are drawn from talks.json. Podcast entries and the A/V note are PLACEHOLDER/TODO for Ace. contactEmail comes from press.json.",
   "hero": {
-    "eyebrow": "Speaking · Speaker kit",
-    "name": "Adewale “Ace” Abati",
-    "headline": "Web engineer. Developer advocate. Applied AI engineer.",
-    "lead": "Keynotes, sessions, and mentorship on web engineering, developer advocacy, and applied agentic AI.",
-    "primaryCta": "Get in touch",
+    "eyebrow": "Adewale “Ace” Abati · Amsterdam",
+    "title": "Talks & keynotes",
+    "lead": "I speak about how developers can build with AI agents, review changes in large codebases and get involved in open source.",
     "headshot": {
       "webp": "/press/ace-headshot-portrait.webp",
       "jpg": "/press/ace-headshot-portrait.jpg",
@@ -13,105 +10,53 @@
       "alt": "Studio portrait of Adewale “Ace” Abati"
     }
   },
-  "topics": {
-    "eyebrow": "Signature topics",
-    "title": "What I speak about.",
-    "items": [
-      {
-        "title": "Agents in real life",
-        "talks": [
-          "The Modern AI Stack: Agents, MCP and Skills",
-          "Adopting AI Agents as a Tool for Everyone",
-          "Intro to Goose"
-        ]
-      },
-      {
-        "title": "Applied AI",
-        "talks": [
-          "Scaling AI-Assisted Development in Large Codebases",
-          "Plugging AI into everything: Model Context Protocol Simplified"
-        ]
-      },
-      {
-        "title": "Developer relations",
-        "talks": [
-          "Supercharging your career with Social currency",
-          "Practical Approach To Contributing To Open Source",
-          "Making your first Code Contribution"
-        ]
-      }
-    ]
-  },
-  "highlights": {
-    "eyebrow": "Keynotes & recent talks",
-    "title": "Highlights.",
-    "items": [
-      {
-        "kicker": "Keynote · 2024",
-        "title": "Chapter Leads Summit Keynote",
-        "detail": "OSCA Chapter Leads Summit 2024",
-        "href": "https://www.youtube.com/watch?v=Z2u3bsMNv0Q"
-      },
-      {
-        "kicker": "Talk · 2026",
-        "title": "The Modern AI Stack: Agents, MCP and Skills",
-        "detail": "AGNTCon + MCPCon Europe · slides on this site",
-        "href": "/slides/modern-ai-stack/"
-      },
-      {
-        "kicker": "Talk · 2026",
-        "title": "Scaling AI-Assisted Development in Large Codebases",
-        "detail": "RenderATL 2026 · slides on this site",
-        "href": "/slides/scaling-ai-large-codebases/"
-      }
-    ]
-  },
-  "podcasts": {
-    "eyebrow": "Podcasts & panels",
-    "title": "Conversations and stages.",
-    "note": "PLACEHOLDER — Ace to add real podcast and panel appearances.",
-    "items": [
-      {
-        "todo": true,
-        "kind": "Podcast",
-        "title": "TODO: podcast or show name",
-        "detail": "TODO: episode title and date",
-        "href": ""
-      },
-      {
-        "todo": true,
-        "kind": "Panel",
-        "title": "TODO: panel or event name",
-        "detail": "TODO: topic and date",
-        "href": ""
-      },
-      {
-        "todo": true,
-        "kind": "Podcast",
-        "title": "TODO: podcast or show name",
-        "detail": "TODO: episode title and date",
-        "href": ""
-      }
-    ]
-  },
+  "topics": [
+    {
+      "title": "Building with AI agents",
+      "takeaway": "Learn when to give an agent instructions, when to connect a tool with MCP and when to turn a repeated task into a skill.",
+      "talkId": "21"
+    },
+    {
+      "title": "AI in large codebases",
+      "takeaway": "See how to give a coding agent the context it needs, limit the scope of a change and make the result easier for teammates to review.",
+      "talkId": "19"
+    },
+    {
+      "title": "How open source communities shape careers",
+      "takeaway": "See how local chapters helped me grow as a developer and how community leaders can create those opportunities for others.",
+      "talkId": "24"
+    }
+  ],
+  "podcasts": [
+    {
+      "show": "Open Source Ready",
+      "title": "Codename Goose and the Future of AI Agents",
+      "date": "June 2025",
+      "href": "https://www.heavybit.com/library/podcasts/open-source-ready/ep-15-codename-goose-and-the-future-of-ai-agents-with-adewale-abati"
+    },
+    {
+      "show": "Beyond Coding",
+      "title": "Web5 and the Future of Web Development",
+      "date": "July 2024",
+      "href": "https://www.youtube.com/watch?v=rTzlTgQgrHU"
+    },
+    {
+      "show": "PodRocket",
+      "title": "Reimagining Web Development in Your Browser",
+      "date": "October 2022",
+      "href": "https://podrocket.logrocket.com/codesandbox"
+    }
+  ],
   "pressKit": {
-    "eyebrow": "Press kit",
-    "title": "Bios, headshot, and booking.",
-    "base": "Based in Amsterdam.",
-    "avNote": "TODO: Ace to confirm A/V and booking requirements.",
     "shortBio": {
-      "label": "Short bio · 50 words",
-      "text": "Adewale “Ace” Abati is a web engineer, developer advocate, and applied AI engineer. Based in Amsterdam, he shipped for the web at HotelsNG, Flutterwave, and CodeSandbox. A GitHub Star and Agentic AI Foundation Ambassador, previously at Block on goose, with 25 talks, he now builds with AI agents."
+      "label": "Short bio",
+      "text": "Adewale “Ace” Abati is a developer advocate and applied AI engineer based in Amsterdam. He helps developers build with AI agents and contribute to open source. A GitHub Star and Agentic AI Foundation Ambassador, he previously worked on the open source agent goose at Block."
     },
     "longBio": {
-      "label": "Long bio · 120 words",
-      "text": "Adewale “Ace” Abati is a web engineer, developer advocate, and applied AI engineer whose work combines shipping for the web, leading developer communities, and building with AI agents. He has built products at HotelsNG, Flutterwave, CodeSandbox, Ingressive, and Hirefreehands. A GitHub Star and Agentic AI Foundation Ambassador, previously at Block working on goose, with 25 talks including RenderATL and AGNTCon + MCPCon Europe. He now works in applied agentic AI so technical products land with the people who use them, helping engineers and non-developers use AI in practical workflows through engineering, technical storytelling, talks, and community teaching. He publishes tutorials and long-form videos, shares hands-on walkthroughs with developers who trust real demos, and is based in Amsterdam and open to speaking invitations."
+      "label": "Full bio",
+      "text": "Adewale “Ace” Abati is a developer advocate and applied AI engineer based in Amsterdam. He previously worked at CodeSandbox and Flutterwave. At Block, he helped developers get started with goose, an open source AI agent.\n\nAce speaks about the decisions developers face when bringing AI into their work, from choosing which tools an agent can access to reviewing its changes in a large codebase. He has spoken at RenderATL, AGNTCon + MCPCon Europe and the Open Source Community Africa Chapter Leads Summit. He is a GitHub Star and an Agentic AI Foundation Ambassador."
     },
-    "headshotLabel": "Download approved headshot",
-    "copyLabel": "Copy",
-    "copiedLabel": "Copied",
-    "primaryCta": "Get in touch",
-    "primaryCtaHref": "#get-in-touch",
+    "headshotLabel": "Download headshot (JPG)",
     "crossLink": {
       "text": "Brand partnership?",
       "label": "See the media kit",

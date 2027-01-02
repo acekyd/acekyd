@@ -22,7 +22,7 @@ export default defineEventHandler(async (event) => {
   lines.push('# Adewale "Ace" Abati')
   lines.push('')
   lines.push(
-    '> Web Engineer and Staff Developer Advocate at Block. Writing, talks, and open-source projects on agentic AI, developer experience, and community building.',
+    '> Web engineer, developer advocate and applied AI engineer based in Amsterdam. Writing, talks, and open-source projects on agentic AI, developer experience, and community building.',
   )
   lines.push('')
   lines.push(

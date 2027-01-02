@@ -1,44 +1,38 @@
 <template>
   <div>
-    <!-- ===================== HEADER ===================== -->
-    <PageHero
-      eyebrow="Speaking"
-      title="Talks & Presentations"
-      description="Keynotes, sessions, and mentorship at conferences, meetups, and community events on developer relations, open source, and building with AI."
-    >
-      <dl class="mt-10 flex flex-wrap gap-x-12 gap-y-6">
-          <div v-for="stat in stats" :key="stat.label" :title="stat.title">
-            <dt class="text-3xl font-bold tracking-tight text-ink md:text-4xl">{{ stat.value }}</dt>
-            <dd class="mt-1 text-sm text-ink-faint">{{ stat.label }}</dd>
-          </div>
+    <PageHero :eyebrow="speaker.hero.eyebrow" :title="speaker.hero.title" :description="speaker.hero.lead">
+      <nav class="mt-7 flex flex-wrap items-center gap-3" aria-label="Speaking enquiries and resources">
+        <a href="#get-in-touch" class="btn">Invite me to speak</a>
+        <a href="#press-kit" class="btn-ghost">Speaker kit</a>
+        <a href="#watch" class="link-underline px-2 py-2 text-sm font-medium">Watch talks</a>
+        <a href="#archive" class="link-underline px-2 py-2 text-sm font-medium">Talk archive</a>
+      </nav>
+      <dl class="mt-9 flex flex-wrap gap-x-10 gap-y-4">
+        <div v-for="stat in stats" :key="stat.label" :title="stat.title" class="flex flex-col">
+          <dt class="mb-1 text-sm text-ink-faint">{{ stat.label }}</dt>
+          <dd class="text-2xl font-bold tracking-tight text-ink md:text-3xl">{{ stat.value }}</dd>
+        </div>
       </dl>
     </PageHero>
 
-    <div class="container-wide pt-8">
-      <a
-        href="#press-kit"
-        class="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-border bg-surface px-5 py-4 no-underline transition-colors hover:border-accent/40"
-      >
-        <span>
-          <span class="eyebrow mb-1 block">Speaker kit</span>
-          <span class="text-sm text-ink-soft">Booking a talk, podcast or panel? Jump to the speaker press kit ↓</span>
-        </span>
-        <span class="btn-ghost !px-4 !py-2 text-xs">Press kit</span>
-      </a>
-    </div>
-
-    <div class="container-wide py-14 md:py-20">
-      <!-- ===================== WATCH (from YouTube playlist) ===================== -->
-      <section class="mb-16">
-        <div class="mb-6 flex items-center gap-2">
-          <span class="h-1.5 w-1.5 rounded-full bg-accent" />
-          <h2 class="text-sm font-semibold uppercase tracking-[0.18em] text-ink-faint">Watch</h2>
-        </div>
-        <PlaylistCarousel :playlist-url="playlistUrl" @count="playlistCount = $event" />
+    <TalksSpeakerKit>
+      <section id="watch" class="container-wide scroll-mt-24 py-10" aria-labelledby="watch-title">
+        <h2 id="watch-title" class="mb-6 text-2xl font-bold tracking-tight text-ink md:text-3xl">Watch past talks</h2>
+        <PlaylistCarousel :playlist-url="playlistUrl" />
       </section>
+    </TalksSpeakerKit>
 
-      <!-- ===================== TIMELINE ===================== -->
-      <section ref="railEl" class="relative">
+    <div id="archive" class="container-wide scroll-mt-24 py-14 md:py-20">
+      <div class="mb-8 flex flex-wrap items-center justify-between gap-4">
+        <h2 class="text-3xl font-bold tracking-tight text-ink md:text-4xl">Talk archive</h2>
+        <a href="#get-in-touch" class="link-underline text-sm font-medium">Invite me to speak</a>
+      </div>
+      <nav aria-label="Jump to a year" class="mb-8 flex flex-wrap gap-2">
+        <a v-for="group in groupedTalks" :key="group.year" :href="`#talks-${group.year}`" class="chip">
+          {{ group.year }}
+        </a>
+      </nav>
+      <section ref="railEl" class="relative" aria-label="Talks by year">
         <!-- base rail + animated progress -->
         <span class="pointer-events-none absolute bottom-2 top-2 left-[7px] w-px bg-border md:left-[9px]" aria-hidden="true" />
         <span
@@ -47,7 +41,7 @@
           aria-hidden="true"
         />
 
-        <div v-for="group in groupedTalks" :key="group.year" class="mb-4">
+        <div v-for="group in groupedTalks" :key="group.year" :id="`talks-${group.year}`" class="mb-4 scroll-mt-28">
           <!-- year marker -->
           <div class="relative mb-7 flex items-baseline gap-4 pl-10 md:pl-16">
             <span class="absolute top-2 left-[7px] h-4 w-4 -translate-x-1/2 rounded-full border-2 border-accent bg-bg md:left-[9px]" aria-hidden="true" />
@@ -128,24 +122,17 @@
         </div>
       </section>
 
-      <p class="mt-10 border-t border-border pt-8 text-sm text-ink-faint">
-        Want me to speak at your event?
-        <a href="#press-kit" class="link-underline font-medium">Jump to the speaker kit</a>
-        or
-        <a href="https://x.com/acekyd" target="_blank" rel="noopener" class="link-underline font-medium">reach out on X</a>.
-      </p>
+      <a href="#archive" class="link-underline text-sm font-medium">Back to years ↑</a>
     </div>
-
-    <TalksSpeakerKit />
   </div>
 </template>
 
 <script setup lang="ts">
 import Talks from "assets/data/talks.json";
 import speaking from "assets/data/speaking.json";
+import speaker from "assets/data/speaker.json";
 
 const playlistUrl = 'https://www.youtube.com/playlist?list=PLAyyyOpVb_GU2UWRuTKubUlwbBZvV28P6'
-const playlistCount = ref(0)
 
 interface Talk {
   id: string;
@@ -166,11 +153,13 @@ interface YearGroup {
   talks: Talk[];
 }
 
-useHead({ titleTemplate: 'Talks and Presentations - Adewale Abati' })
+const title = 'Talks & keynotes | Adewale “Ace” Abati'
+const description = 'Watch talks, explore AI and open source topics, or invite Adewale “Ace” Abati to speak at a conference, on a panel or on a podcast.'
+useHead({ titleTemplate: title })
 useSeoMeta({
-  description: 'Public speaking engagements, keynotes, and technical presentations by Adewale "Ace" Abati on developer advocacy, AI, and open source.',
-  ogTitle: 'Talks and Presentations - Adewale Abati',
-  ogDescription: 'Public speaking engagements, keynotes, and technical presentations by Adewale "Ace" Abati on developer advocacy, AI, and open source.',
+  description,
+  ogTitle: title,
+  ogDescription: description,
   ogUrl: 'https://adewaleabati.com/talks',
 })
 
@@ -230,24 +219,20 @@ const stats = computed(() => {
       label: 'Talks delivered',
     },
     {
-      value: `${new Date().getFullYear() - since}+`,
-      label: `Years speaking (since ${since})`,
+      value: since,
+      label: 'Speaking since',
     },
     {
-      value: `${countryCount}${speaking.includeOnline ? '+' : ''}`,
-      label: speaking.includeOnline ? 'Countries + online' : 'Countries',
+      value: countryCount,
+      label: 'Countries',
       title: speaking.countries.join(' · '),
-    },
-    {
-      value: playlistCount.value ? `${playlistCount.value}` : '—',
-      label: 'Videos & appearances',
     },
   ]
 })
 
 // ---- helpers -------------------------------------------------------------
 function primaryLink(t: Talk) {
-  return t.video || t.website || t.slides || ''
+  return t.video || t.slides || t.website || ''
 }
 
 // ---- scroll-driven rail progress ----------------------------------------
