@@ -1,5 +1,5 @@
 {
-  "_comment": "Brand media kit content for /media-kit. Page, PDF, and OG card read this file. contactEmail is a placeholder until Ace confirms it. topContent thumbnails live under public/media-kit/posts/.",
+  "_comment": "Brand media kit content for /media-kit. Page, PDF, and OG card read this file. contactEmail is a placeholder until Ace confirms it. topContent entries are {platform, url, title, thumbnail, date}; X posts may omit thumbnail and render as text cards. Thumbnails live under public/media-kit/posts/.",
   "updated": "27 Dec 2026",
   "updatedLong": "27 December 2026",
   "path": "/media-kit",
@@ -138,30 +138,25 @@
     ]
   },
   "content": {
-    "eyebrow": "Best-performing content",
-    "title": "Recent standout posts.",
-    "source": "Metrics via Beacons & X, Jan 2027"
+    "eyebrow": "Example work",
+    "title": "Example work.",
+    "lead": "A few recent pieces across platforms."
   },
   "topContent": [
     {
       "platform": "X",
+      "handle": "@acekyd",
       "url": "https://x.com/acekyd/status/2016482794839462175",
       "title": "Here’s how I build with AI in 2026",
       "thumbnail": "",
-      "metrics": [
-        { "label": "Impressions", "value": "48.2K" },
-        { "label": "Likes", "value": "1.2K" }
-      ],
       "date": "2026-01-28"
     },
     {
       "platform": "X",
+      "handle": "@acekyd",
       "url": "https://x.com/acekyd/status/2093353288024432807",
-      "title": "This is entirely AI?",
+      "title": "This is entirely AI? 😅",
       "thumbnail": "",
-      "metrics": [
-        { "label": "Impressions", "value": "31.3K" }
-      ],
       "date": "2026-08-28"
     },
     {
@@ -169,9 +164,6 @@
       "url": "https://www.instagram.com/reel/DdMzIV2R5vZ/",
       "title": "The iPhone Duo only comes in two refined colors",
       "thumbnail": "/media-kit/posts/instagram-2026-09-12-iphone-duo-two-colors.jpg",
-      "metrics": [
-        { "label": "Views", "value": "8.2K" }
-      ],
       "date": "2026-09-12"
     },
     {
@@ -179,10 +171,6 @@
       "url": "https://www.instagram.com/reel/DYpdNelISDE/",
       "title": "Are you still worthy? Or everything is gone?",
       "thumbnail": "/media-kit/posts/instagram-2026-05-22-are-you-still-worthy.jpg",
-      "metrics": [
-        { "label": "Views", "value": "7.3K" },
-        { "label": "Engagement", "value": "5.6%" }
-      ],
       "date": "2026-05-22"
     },
     {
@@ -190,9 +178,6 @@
       "url": "https://www.youtube.com/watch?v=L1Lur2AOnXY",
       "title": "Unboxing the PS5 DualSense Edge Controller",
       "thumbnail": "/media-kit/posts/youtube-2026-01-20-ps5-dualsense-edge-unboxing.jpg",
-      "metrics": [
-        { "label": "Views", "value": "7.1K" }
-      ],
       "date": "2026-01-20"
     },
     {
@@ -200,9 +185,6 @@
       "url": "https://www.instagram.com/reel/DU5nWfqDsGQ/",
       "title": "The vibe coder is always right.",
       "thumbnail": "/media-kit/posts/instagram-2026-02-18-vibe-coder-always-right.jpg",
-      "metrics": [
-        { "label": "Views", "value": "6.0K" }
-      ],
       "date": "2026-02-18"
     },
     {
@@ -210,9 +192,6 @@
       "url": "https://www.instagram.com/reel/DVg2FwdiG5H/",
       "title": "I definitely don’t use my Meta Quest as much...",
       "thumbnail": "/media-kit/posts/instagram-2026-03-05-meta-quest.jpg",
-      "metrics": [
-        { "label": "Views", "value": "5.5K" }
-      ],
       "date": "2026-03-05"
     },
     {
@@ -220,10 +199,6 @@
       "url": "https://www.tiktok.com/@acekydtv/video/7665368577469353233",
       "title": "To build your own automated command center...",
       "thumbnail": "/media-kit/posts/tiktok-2026-07-22-automated-command-center.jpg",
-      "metrics": [
-        { "label": "Views", "value": "3.5K" },
-        { "label": "Engagement", "value": "8.2%" }
-      ],
       "date": "2026-07-22"
     }
   ],

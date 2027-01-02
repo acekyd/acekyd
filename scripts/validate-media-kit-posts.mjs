@@ -17,7 +17,7 @@ let failed = 0
 
 for (const [index, post] of posts.entries()) {
   const label = `${index + 1}. ${post.platform} · ${post.title}`
-  if (!post.platform || !post.url || !post.title || !post.date || !Array.isArray(post.metrics) || !post.metrics.length) {
+  if (!post.platform || !post.url || !post.title || !post.date) {
     console.error(`MISSING FIELDS  ${label}`)
     failed += 1
     continue
