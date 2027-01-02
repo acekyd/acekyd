@@ -24,10 +24,6 @@ for (const [index, post] of posts.entries()) {
   }
 
   if (!post.thumbnail) {
-    if (String(post.platform).toLowerCase() === 'x') {
-      console.log(`OK  text card  ${label}`)
-      continue
-    }
     console.error(`MISSING THUMB  ${label}`)
     failed += 1
     continue

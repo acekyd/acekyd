@@ -1,5 +1,5 @@
 {
-  "_comment": "Brand media kit content for /media-kit. Page, PDF, and OG card read this file. contactEmail is a placeholder until Ace confirms it. topContent entries are {platform, url, title, thumbnail, date}; X posts may omit thumbnail and render as text cards. Thumbnails live under public/media-kit/posts/.",
+  "_comment": "Brand media kit content for /media-kit. Page, PDF, and OG card read this file. contactEmail is a placeholder until Ace confirms it. topContent entries are {platform, url, title, thumbnail, date}. Thumbnails live under public/media-kit/posts/.",
   "updated": "27 Dec 2026",
   "updatedLong": "27 December 2026",
   "path": "/media-kit",
@@ -145,19 +145,10 @@
   "topContent": [
     {
       "platform": "X",
-      "handle": "@acekyd",
       "url": "https://x.com/acekyd/status/2016482794839462175",
       "title": "Here’s how I build with AI in 2026",
-      "thumbnail": "",
+      "thumbnail": "/media-kit/posts/x-2026-01-28-how-i-build-with-ai.jpg",
       "date": "2026-01-28"
-    },
-    {
-      "platform": "X",
-      "handle": "@acekyd",
-      "url": "https://x.com/acekyd/status/2093353288024432807",
-      "title": "This is entirely AI? 😅",
-      "thumbnail": "",
-      "date": "2026-08-28"
     },
     {
       "platform": "Instagram",
@@ -179,6 +170,13 @@
       "title": "Unboxing the PS5 DualSense Edge Controller",
       "thumbnail": "/media-kit/posts/youtube-2026-01-20-ps5-dualsense-edge-unboxing.jpg",
       "date": "2026-01-20"
+    },
+    {
+      "platform": "YouTube",
+      "url": "https://www.youtube.com/watch?v=3od97GnaT8A",
+      "title": "Libernovo Omni Unboxing + Assembly",
+      "thumbnail": "/media-kit/posts/youtube-2026-02-16-libernovo-omni-unboxing.jpg",
+      "date": "2026-02-16"
     },
     {
       "platform": "Instagram",
